@@ -23,7 +23,9 @@ export default function HeroSection() {
         <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.1] mb-3">
           Le bon goût du lait local
           <br />
-          <strong className="text-yellow-300 font-pumpkin">A mansi</strong>
+          <strong className="text-yellow-300 font-pumpkin">
+            Aʼmansi
+          </strong>
         </h1>
 
         <p className="text-sm sm:text-base md:text-lg text-white/80 mb-6 max-w-105">
