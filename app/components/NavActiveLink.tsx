@@ -15,7 +15,7 @@ export default function NavActiveLink({ href, label }: Props) {
   return (
     <Link
       href={href}
-      className={`text-[13px] tracking-wide transition-colors ${
+      className={`text-[15px] tracking-wide transition-colors ${
         isActive
           ? "text-white font-medium underline underline-offset-4 decoration-white/40"
           : "text-white/80 hover:text-white"

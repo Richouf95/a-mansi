@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "motion/react";
+import { TrendingUp, Handshake, Leaf, Smartphone } from "lucide-react";
 
 const axes = [
   {
@@ -9,7 +10,7 @@ const axes = [
     color: "#E87020",
     colorBg: "rgba(232,112,32,0.07)",
     colorBorder: "rgba(232,112,32,0.18)",
-    emoji: "📈",
+    emoji: TrendingUp,
     title: "Créer de la valeur à chaque maillon",
     desc: "A'mansi rémunère les éleveurs au prix juste, réduit les intermédiaires et crée des emplois locaux directs et indirects dans la transformation et la distribution.",
     items: [
@@ -24,7 +25,7 @@ const axes = [
     color: "#7B1C1C",
     colorBg: "rgba(123,28,28,0.06)",
     colorBorder: "rgba(123,28,28,0.15)",
-    emoji: "🤝",
+    emoji: Handshake,
     title: "Renforcer les communautés rurales",
     desc: "En valorisant le lait local, A'mansi améliore les conditions de vie des familles d'éleveurs et garantit aux consommateurs des produits sains, traçables et abordables.",
     items: [
@@ -39,7 +40,7 @@ const axes = [
     color: "#5A8C1A",
     colorBg: "rgba(90,140,26,0.07)",
     colorBorder: "rgba(90,140,26,0.18)",
-    emoji: "🌿",
+    emoji: Leaf,
     title: "Promouvoir une filière durable",
     desc: "Nos pratiques favorisent l'élevage extensif traditionnel, réduisent le gaspillage alimentaire et soutiennent des méthodes de transformation à faible empreinte écologique.",
     items: [
@@ -54,7 +55,7 @@ const axes = [
     color: "#0B1F14",
     colorBg: "rgba(11,31,20,0.05)",
     colorBorder: "rgba(11,31,20,0.12)",
-    emoji: "📱",
+    emoji: Smartphone,
     title: "Digitaliser la filière laitière",
     desc: "Proxilait connecte tous les acteurs sur une seule plateforme. Éleveurs, transformateurs, distributeurs et consommateurs disposent enfin d'outils numériques adaptés à la réalité nigérienne.",
     items: [
@@ -78,7 +79,7 @@ export default function AxesSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Notre action
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -91,14 +92,14 @@ export default function AxesSection() {
           <button
             key={a.tag}
             onClick={() => setActiveAxe(i)}
-            className="flex items-center gap-2 px-4 py-2 rounded-full text-[13px] font-medium transition-all duration-200 cursor-pointer"
+            className="flex items-center gap-2 px-4 py-2 rounded-full text-[15px] font-medium transition-all duration-200 cursor-pointer"
             style={
               activeAxe === i
                 ? { background: a.color, color: "#fff" }
                 : { background: "rgba(123,28,28,0.06)", color: "#7B1C1C" }
             }
           >
-            <span>{a.emoji}</span>
+            <a.emoji size={16} strokeWidth={2} />
             {a.tag}
           </button>
         ))}
@@ -117,9 +118,9 @@ export default function AxesSection() {
             style={{ background: a.colorBg, borderColor: a.colorBorder }}
           >
             <div>
-              <div className="text-4xl mb-4">{a.emoji}</div>
+              <a.emoji size={40} strokeWidth={1.5} className="mb-4" style={{ color: a.color }} />
               <h3 className="font-serif text-[26px] text-[#2C1A0E] mb-3 leading-snug">{a.title}</h3>
-              <p className="text-[14px] text-[#5a3a2a] leading-relaxed">{a.desc}</p>
+              <p className="text-[15px] text-[#5a3a2a] leading-relaxed">{a.desc}</p>
             </div>
 
             <div className="flex flex-col gap-3">
@@ -139,7 +140,7 @@ export default function AxesSection() {
                       <path d="M2 6l3 3 5-5" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                   </span>
-                  <span className="text-[14px] text-[#3a2a1a] leading-snug">{item}</span>
+                  <span className="text-[15px] text-[#3a2a1a] leading-snug">{item}</span>
                 </motion.div>
               ))}
             </div>

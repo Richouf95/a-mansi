@@ -50,8 +50,8 @@ export default function PartnersSection() {
                 </div>
               </div>
               <div className="px-3.5 py-3 bg-[#FAF6F2] border-t border-[#7B1C1C]/6">
-                <p className="text-[11px] font-medium text-[#3A1A0A] leading-snug">{p.label}</p>
-                <p className="text-[10px] text-[#b09080] mt-0.5 tracking-wide">{p.type}</p>
+                <p className="text-[13px] font-medium text-[#3A1A0A] leading-snug">{p.label}</p>
+                <p className="text-[11px] text-[#b09080] mt-0.5 tracking-wide">{p.type}</p>
               </div>
             </a>
           ))}

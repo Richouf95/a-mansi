@@ -4,8 +4,10 @@ import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "@/app/produits/data";
+import { icons } from "@/app/lib/icons";
 
 function ProductCard({ prod, i }: { prod: Product; i: number }) {
+  const EmojiIcon = prod.emoji ? icons[prod.emoji] : null;
   return (
     <Link href={`/produits/${prod.slug}`} className="block">
       <motion.div
@@ -27,15 +29,19 @@ function ProductCard({ prod, i }: { prod: Product; i: number }) {
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center">
-              <span className="text-[64px] group-hover:scale-110 transition-transform duration-300">
-                {prod.emoji}
-              </span>
+              {EmojiIcon && (
+                <EmojiIcon
+                  size={64}
+                  strokeWidth={1.25}
+                  className="text-[#7B1C1C]/70 group-hover:scale-110 transition-transform duration-300"
+                />
+              )}
             </div>
           )}
           <div className="absolute inset-x-0 bottom-0 h-14 bg-linear-to-t from-black/15 to-transparent" />
           {prod.badge && (
             <span
-              className="absolute top-3 left-3 text-white text-[10px] font-medium rounded-full px-3 py-1 tracking-wide z-10 backdrop-blur-sm"
+              className="absolute top-3 left-3 text-white text-[11px] font-medium rounded-full px-3 py-1 tracking-wide z-10 backdrop-blur-sm"
               style={{ background: prod.badgeBg }}
             >
               {prod.badge}
@@ -47,13 +53,13 @@ function ProductCard({ prod, i }: { prod: Product; i: number }) {
           <div className="font-serif text-[17px] text-[#7B1C1C] font-semibold leading-snug mb-1.5">
             {prod.denomination}
           </div>
-          <p className="text-[12px] text-[#7a5a4a] leading-relaxed mb-4 line-clamp-2 h-[39px] overflow-hidden">
+          <p className="text-[13px] text-[#7a5a4a] leading-relaxed mb-4 line-clamp-2 h-[39px] overflow-hidden">
             {prod.mode_utilisation}
           </p>
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#5A8C1A] shrink-0" />
-              <span className="text-[11px] text-[#5A8C1A] font-medium tracking-wide">
+              <span className="text-[13px] text-[#5A8C1A] font-medium tracking-wide">
                 {prod.quantite.join(", ")}
               </span>
             </div>
@@ -76,9 +82,9 @@ function SectionHeader({ tag, title, desc }: { tag: string; title: string; desc:
       transition={{ duration: 0.6 }}
       className="mb-8"
     >
-      <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">{tag}</div>
+      <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">{tag}</div>
       <h2 className="font-serif text-[28px] text-[#7B1C1C] leading-tight">{title}</h2>
-      <p className="text-[14px] text-[#5a3a2a] mt-3 max-w-2xl">{desc}</p>
+      <p className="text-[15px] text-[#5a3a2a] mt-3 max-w-2xl">{desc}</p>
     </motion.div>
   );
 }

@@ -2,12 +2,13 @@
 
 import { motion } from "motion/react";
 import Link from "next/link";
+import { Milk, Amphora, Truck, ChefHat, Smartphone } from "lucide-react";
 
 const maillons = [
-  { label: "Éleveurs", desc: "Collecte quotidienne du lait frais", icon: "🐄" },
-  { label: "Transformation", desc: "Fabrication artisanale à l'atelier", icon: "🏺" },
-  { label: "Distribution", desc: "Livraison aux points de vente", icon: "🚚" },
-  { label: "Consommateurs", desc: "Produits frais, locaux, traçables", icon: "🧑‍🍳" },
+  { label: "Éleveurs", desc: "Collecte quotidienne du lait frais", icon: Milk },
+  { label: "Transformation", desc: "Fabrication artisanale à l'atelier", icon: Amphora },
+  { label: "Distribution", desc: "Livraison aux points de vente", icon: Truck },
+  { label: "Consommateurs", desc: "Produits frais, locaux, traçables", icon: ChefHat },
 ];
 
 export default function ChaineSection() {
@@ -20,7 +21,7 @@ export default function ChaineSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Comment ça marche
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -39,14 +40,14 @@ export default function ChaineSection() {
             className="relative"
           >
             <div className="bg-white rounded-2xl p-5 text-center h-full flex flex-col items-center gap-3">
-              <div className="w-12 h-12 rounded-full bg-[#F5F0E8] flex items-center justify-center text-2xl">
-                {m.icon}
+              <div className="w-12 h-12 rounded-full bg-[#F5F0E8] flex items-center justify-center text-[#7B1C1C]">
+                <m.icon size={24} strokeWidth={1.75} />
               </div>
               <div>
                 <div className="font-serif text-[15px] text-[#7B1C1C] font-medium mb-1">
                   {m.label}
                 </div>
-                <div className="text-[11px] text-[#9a7a6a] leading-snug">{m.desc}</div>
+                <div className="text-[13px] text-[#9a7a6a] leading-snug">{m.desc}</div>
               </div>
               {i < maillons.length - 1 && (
                 <div className="hidden md:flex absolute -right-2 top-1/2 -translate-y-1/2 z-10 w-4 h-4 items-center justify-center text-[#7B1C1C]/30 text-lg">
@@ -65,8 +66,8 @@ export default function ChaineSection() {
         transition={{ duration: 0.5, delay: 0.3 }}
         className="mt-6 bg-white/60 rounded-2xl px-6 py-4 flex items-center gap-3"
       >
-        <span className="text-xl">📱</span>
-        <p className="text-[13px] text-[#5a3a2a] leading-snug">
+        <Smartphone size={20} className="text-[#5A8C1A] shrink-0" strokeWidth={1.75} />
+        <p className="text-[15px] text-[#5a3a2a] leading-snug">
           Proxilait connecte chaque maillon en temps réel — collectes, paiements, livraisons et traçabilité sur une seule plateforme.{" "}
           <Link href="/proxilait" className="text-[#5A8C1A] font-medium hover:underline">
             En savoir plus →

@@ -20,19 +20,19 @@ export default function PartenairesSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <div className="text-[10px] font-medium text-white/50 tracking-[0.12em] uppercase mb-3">
+          <div className="text-[11px] font-medium text-white/50 tracking-[0.12em] uppercase mb-3">
             Transparence & redevabilité
           </div>
           <h2 className="font-serif text-[28px] md:text-[34px] text-white leading-snug mb-4">
             Nous rendons compte à nos partenaires
           </h2>
-          <p className="text-[14px] text-white/60 leading-relaxed mb-7">
+          <p className="text-[15px] text-white/60 leading-relaxed mb-7">
             Chaque année, A'mansi publie un rapport d'impact détaillé à destination de ses partenaires institutionnels, financiers et communautaires. La confiance se construit dans la durée.
           </p>
           <motion.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
-            className="flex items-center gap-2 bg-[#FAD060] text-[#2C1A0E] rounded-xl px-6 py-3 text-[13px] font-semibold cursor-pointer"
+            className="flex items-center gap-2 bg-[#FAD060] text-[#2C1A0E] rounded-xl px-6 py-3 text-[15px] font-semibold cursor-pointer"
           >
             Télécharger le rapport 2024
             <span>↓</span>
@@ -64,8 +64,8 @@ export default function PartenairesSection() {
                 </div>
               </div>
               <div className="col-span-2 flex flex-col gap-0.5">
-                <span className="text-[13px] font-medium text-white leading-snug">{p.label}</span>
-                <span className="text-[11px] text-white/40">{p.type}</span>
+                <span className="text-[15px] font-medium text-white leading-snug">{p.label}</span>
+                <span className="text-[13px] text-white/40">{p.type}</span>
               </div>
             </motion.a>
           ))}

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "motion/react";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, CheckCircle2 } from "lucide-react";
 
 const roles = [
   { value: "eleveur", label: "Éleveur" },
@@ -36,6 +36,7 @@ const infos = [
     icon: Phone,
     label: "Téléphone",
     value: "+227 87 51 11 11",
+    href: "tel:+22787511111",
     sub: "Lun – Sam, 8h – 18h",
     color: "#5A8C1A",
     colorBg: "rgba(90,140,26,0.07)",
@@ -44,6 +45,7 @@ const infos = [
     icon: Mail,
     label: "Email",
     value: "societeamansi@gmail.com",
+    href: "mailto:societeamansi@gmail.com",
     sub: "Réponse sous 24h",
     color: "#E87020",
     colorBg: "rgba(232,112,32,0.07)",
@@ -59,10 +61,10 @@ const infos = [
 ];
 
 const inputClass =
-  "w-full bg-[#F5F0E8] border border-[#7B1C1C]/12 rounded-xl px-4 py-3 text-[14px] text-[#2C1A0E] placeholder-[#9a7a6a] focus:outline-none focus:border-[#7B1C1C]/40 focus:bg-white transition-all duration-200";
+  "w-full bg-[#F5F0E8] border border-[#7B1C1C]/12 rounded-xl px-4 py-3 text-[15px] text-[#2C1A0E] placeholder-[#9a7a6a] focus:outline-none focus:border-[#7B1C1C]/40 focus:bg-white transition-all duration-200";
 
 const labelClass =
-  "block text-[11px] font-medium text-[#7B1C1C]/70 tracking-wide uppercase mb-1.5";
+  "block text-[13px] font-medium text-[#7B1C1C]/70 tracking-wide uppercase mb-1.5";
 
 export default function ContactForm() {
   const [sent, setSent] = useState(false);
@@ -90,7 +92,7 @@ export default function ContactForm() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-3"
+          className="order-2 lg:order-0 lg:col-span-3"
         >
           {sent ? (
             <motion.div
@@ -99,11 +101,11 @@ export default function ContactForm() {
               transition={{ duration: 0.4 }}
               className="flex flex-col items-center justify-center text-center py-16 gap-5"
             >
-              <div className="w-16 h-16 rounded-full bg-[#5A8C1A]/10 flex items-center justify-center text-3xl">
-                ✅
+              <div className="w-16 h-16 rounded-full bg-[#5A8C1A]/10 flex items-center justify-center text-[#5A8C1A]">
+                <CheckCircle2 size={32} strokeWidth={1.5} />
               </div>
               <h3 className="font-serif text-[26px] text-[#7B1C1C]">Message envoyé !</h3>
-              <p className="text-[14px] text-[#7a5a4a] leading-relaxed max-w-sm">
+              <p className="text-[15px] text-[#7a5a4a] leading-relaxed max-w-sm">
                 Merci pour votre message. Notre équipe vous répondra dans les 24 heures.
               </p>
               <button
@@ -111,7 +113,7 @@ export default function ContactForm() {
                   setSent(false);
                   setForm({ nom: "", email: "", telephone: "", role: "", sujet: "", message: "" });
                 }}
-                className="text-[13px] text-[#7B1C1C] font-medium border-b border-[#7B1C1C]/30 pb-0.5 hover:border-[#7B1C1C] transition-colors cursor-pointer"
+                className="text-[15px] text-[#7B1C1C] font-medium border-b border-[#7B1C1C]/30 pb-0.5 hover:border-[#7B1C1C] transition-colors cursor-pointer"
               >
                 Envoyer un autre message
               </button>
@@ -119,7 +121,7 @@ export default function ContactForm() {
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-6">
               <div>
-                <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+                <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
                   Formulaire de contact
                 </div>
                 <h2 className="font-serif text-[28px] text-[#7B1C1C]">Envoyez-nous un message</h2>
@@ -185,7 +187,7 @@ export default function ContactForm() {
                       key={s.value}
                       type="button"
                       onClick={() => setForm({ ...form, sujet: s.value })}
-                      className="px-4 py-2 rounded-full text-[12px] font-medium transition-all duration-200 cursor-pointer border"
+                      className="px-4 py-2 rounded-full text-[13px] font-medium transition-all duration-200 cursor-pointer border"
                       style={
                         form.sujet === s.value
                           ? { background: "#7B1C1C", color: "#fff", borderColor: "#7B1C1C" }
@@ -214,12 +216,12 @@ export default function ContactForm() {
                 type="submit"
                 whileHover={{ scale: 1.01 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full sm:w-auto self-start bg-[#7B1C1C] text-white rounded-xl px-8 py-3.5 text-[14px] font-medium cursor-pointer hover:bg-[#6a1717] transition-colors"
+                className="w-full sm:w-auto self-start bg-[#7B1C1C] text-white rounded-xl px-8 py-3.5 text-[15px] font-medium cursor-pointer hover:bg-[#6a1717] transition-colors"
               >
                 Envoyer le message →
               </motion.button>
 
-              <p className="text-[11px] text-[#9a7a6a]">
+              <p className="text-[13px] text-[#9a7a6a]">
                 * Champs obligatoires. Vos données ne sont pas partagées avec des tiers.
               </p>
             </form>
@@ -232,32 +234,38 @@ export default function ContactForm() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.15 }}
-          className="lg:col-span-2 flex flex-col gap-4 lg:pt-16"
+          className="order-1 lg:order-0 lg:col-span-2 flex flex-col gap-4 lg:pt-16"
         >
-          {infos.map((info, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, x: 16 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: i * 0.08 }}
-              className="flex items-start gap-4 p-5 rounded-2xl border border-[#7B1C1C]/8 bg-[#F5F0E8]"
-            >
-              <div
-                className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
-                style={{ background: info.colorBg }}
+          {infos.map((info, i) => {
+            const Wrapper = info.href ? motion.a : motion.div;
+            return (
+              <Wrapper
+                key={i}
+                href={info.href}
+                initial={{ opacity: 0, x: 16 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: i * 0.08 }}
+                className={`flex items-start gap-4 p-5 rounded-2xl border border-[#7B1C1C]/8 bg-[#F5F0E8] ${
+                  info.href ? "hover:bg-white hover:border-[#7B1C1C]/15 transition-colors cursor-pointer" : ""
+                }`}
               >
-                <info.icon size={18} style={{ color: info.color }} />
-              </div>
-              <div>
-                <div className="text-[11px] font-medium text-[#9a7a6a] tracking-wide uppercase mb-0.5">
-                  {info.label}
+                <div
+                  className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                  style={{ background: info.colorBg }}
+                >
+                  <info.icon size={18} style={{ color: info.color }} />
                 </div>
-                <div className="text-[14px] font-medium text-[#2C1A0E]">{info.value}</div>
-                <div className="text-[12px] text-[#9a7a6a] mt-0.5">{info.sub}</div>
-              </div>
-            </motion.div>
-          ))}
+                <div>
+                  <div className="text-[13px] font-medium text-[#9a7a6a] tracking-wide uppercase mb-0.5">
+                    {info.label}
+                  </div>
+                  <div className="text-[15px] font-medium text-[#2C1A0E]">{info.value}</div>
+                  <div className="text-[13px] text-[#9a7a6a] mt-0.5">{info.sub}</div>
+                </div>
+              </Wrapper>
+            );
+          })}
         </motion.div>
       </div>
     </section>

@@ -29,7 +29,7 @@ export default function TemoignagesSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Ils témoignent
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -61,14 +61,14 @@ export default function TemoignagesSection() {
 
             <div className="flex items-center gap-3 pt-4 border-t border-[#7B1C1C]/8">
               <div
-                className="w-9 h-9 rounded-full flex items-center justify-center text-[14px] font-medium text-white shrink-0"
+                className="w-9 h-9 rounded-full flex items-center justify-center text-[15px] font-medium text-white shrink-0"
                 style={{ background: t.avatarBg }}
               >
                 {t.avatar}
               </div>
               <div>
-                <div className="text-[13px] font-medium text-[#7B1C1C]">{t.name}</div>
-                <div className="text-[11px] text-[#9a7a6a] mt-0.5">{t.role}</div>
+                <div className="text-[15px] font-medium text-[#7B1C1C]">{t.name}</div>
+                <div className="text-[13px] text-[#9a7a6a] mt-0.5">{t.role}</div>
               </div>
             </div>
           </motion.div>

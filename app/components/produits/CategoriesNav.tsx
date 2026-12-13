@@ -13,7 +13,7 @@ export default function CategoriesNav() {
           <a
             key={cat.label}
             href={cat.href}
-            className="shrink-0 px-5 py-3.5 text-[12px] font-medium text-[#7B1C1C]/60 hover:text-[#7B1C1C] border-b-2 border-transparent hover:border-[#7B1C1C] transition-all whitespace-nowrap"
+            className="shrink-0 px-5 py-3.5 text-[13px] font-medium text-[#7B1C1C]/60 hover:text-[#7B1C1C] border-b-2 border-transparent hover:border-[#7B1C1C] transition-all whitespace-nowrap"
           >
             {cat.label}
           </a>

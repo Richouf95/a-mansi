@@ -75,7 +75,7 @@ export default function TestimonialsSection() {
               ))}
             </div>
 
-            <p className={`font-serif text-[14px] leading-[1.75] italic mb-5 flex-1 ${
+            <p className={`font-serif text-[15px] leading-[1.75] italic mb-5 flex-1 ${
               temo.featured ? "text-white/90" : "text-[#2C1A0E]"
             }`}>
               &ldquo;{temo.text}&rdquo;
@@ -85,7 +85,7 @@ export default function TestimonialsSection() {
 
             <div className="flex items-center gap-2.5">
               <div
-                className="w-9 h-9 rounded-full flex items-center justify-center text-[14px] font-medium text-white shrink-0"
+                className="w-9 h-9 rounded-full flex items-center justify-center text-[15px] font-medium text-white shrink-0"
                 style={{ background: temo.avatarBg }}
               >
                 {temo.avatar}
@@ -94,7 +94,7 @@ export default function TestimonialsSection() {
                 <div className={`text-xs font-medium ${temo.featured ? "text-[#FAD060]" : "text-[#7B1C1C]"}`}>
                   {temo.name}
                 </div>
-                <div className={`text-[10px] mt-0.5 ${temo.featured ? "text-white/55" : "text-[#9a7a6a]"}`}>
+                <div className={`text-[11px] mt-0.5 ${temo.featured ? "text-white/55" : "text-[#9a7a6a]"}`}>
                   {temo.role}
                 </div>
               </div>
@@ -118,7 +118,7 @@ export default function TestimonialsSection() {
               </svg>
             ))}
           </div>
-          <span className="text-[13px] font-medium text-[#7B1C1C]">4.9 / 5</span>
+          <span className="text-[15px] font-medium text-[#7B1C1C]">4.9 / 5</span>
         </div>
         <div className="w-px h-4 bg-[#7B1C1C]/15" />
         <span className="text-xs text-[#9a7a6a]">Basé sur 120+ avis clients</span>

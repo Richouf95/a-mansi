@@ -1,11 +1,12 @@
 "use client";
 
 import { motion } from "motion/react";
+import { Store, ShoppingBasket, Building2 } from "lucide-react";
 
 const lieux = [
-  { title: "Supermarchés", desc: "Casino, Sonichar, Leader Price", icon: "🏬" },
-  { title: "Marchés locaux", desc: "Katako, Grand Marché, Wadata", icon: "🛒" },
-  { title: "Boutiques partenaires", desc: "Épiceries et boutiques de quartier", icon: "🏪" },
+  { title: "Supermarchés", desc: "Casino, Sonichar, Leader Price", icon: Store },
+  { title: "Marchés locaux", desc: "Katako, Grand Marché, Wadata", icon: ShoppingBasket },
+  { title: "Boutiques partenaires", desc: "Épiceries et boutiques de quartier", icon: Building2 },
 ];
 
 export default function PointsDeVenteSection() {
@@ -18,13 +19,13 @@ export default function PointsDeVenteSection() {
         transition={{ duration: 0.6 }}
         className="text-center mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Points de vente
         </div>
         <h2 className="font-serif text-[28px] text-[#7B1C1C] mb-4">
           Où trouver nos produits
         </h2>
-        <p className="text-[14px] text-[#5a3a2a] max-w-xl mx-auto leading-relaxed">
+        <p className="text-[15px] text-[#5a3a2a] max-w-xl mx-auto leading-relaxed">
           Nos produits sont disponibles dans de nombreux points de vente à travers le Niger,
           notamment à Niamey et dans les principales régions.
         </p>
@@ -41,9 +42,9 @@ export default function PointsDeVenteSection() {
             whileHover={{ y: -4 }}
             className="bg-[#F5F0E8] rounded-2xl p-6 text-center border border-[#7B1C1C]/10 cursor-pointer transition-shadow hover:shadow-md"
           >
-            <div className="text-4xl mb-3">{loc.icon}</div>
+            <loc.icon size={40} strokeWidth={1.5} className="mx-auto mb-3 text-[#7B1C1C]" />
             <div className="font-serif text-[18px] text-[#7B1C1C] font-semibold mb-2">{loc.title}</div>
-            <div className="text-[13px] text-[#7a5a4a] leading-relaxed">{loc.desc}</div>
+            <div className="text-[15px] text-[#7a5a4a] leading-relaxed">{loc.desc}</div>
           </motion.div>
         ))}
       </div>

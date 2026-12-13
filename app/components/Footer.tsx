@@ -26,7 +26,7 @@ export default function Footer() {
 
         {/* Navigation */}
         <div>
-          <div className="text-[11px] font-medium text-white/70 tracking-widest uppercase mb-3">
+          <div className="text-[13px] font-medium text-white/70 tracking-widest uppercase mb-3">
             Navigation
           </div>
           <div className="flex flex-col gap-1.5">
@@ -44,7 +44,7 @@ export default function Footer() {
 
         {/* Proxilait */}
         <div>
-          <div className="text-[11px] font-medium text-white/70 tracking-widest uppercase mb-3">
+          <div className="text-[13px] font-medium text-white/70 tracking-widest uppercase mb-3">
             Proxilait
           </div>
           <div className="flex flex-col gap-1.5">
@@ -62,7 +62,7 @@ export default function Footer() {
 
         {/* Contact */}
         <div>
-          <div className="text-[11px] font-medium text-white/70 tracking-widest uppercase mb-3">
+          <div className="text-[13px] font-medium text-white/70 tracking-widest uppercase mb-3">
             Contact
           </div>
           <div className="flex flex-col gap-1.5">
@@ -90,7 +90,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 pt-4 flex justify-center items-center">
-        <span className="text-[11px] text-white/30 text-center">
+        <span className="text-[13px] text-white/30 text-center">
           © {new Date().getFullYear()} {' '} A&apos;mansi Fromagerie. <br /> Tous droits réservés.
         </span>
       </div>

@@ -5,6 +5,7 @@ import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import { allProducts } from "@/app/produits/data";
+import { icons } from "@/app/lib/icons";
 
 const phares = allProducts.filter((p) => p.badge === "Phare");
 const products = phares.length >= 3 ? phares.slice(0, 3) : allProducts.slice(0, 3);
@@ -38,7 +39,7 @@ export default function ProductsSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <div className="text-[10px] text-center font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+          <div className="text-[11px] text-center font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
             Nos produits
           </div>
           <h2 className="font-serif text-[28px] text-[#7B1C1C] leading-tight text-center mb-4">
@@ -57,7 +58,9 @@ export default function ProductsSection() {
       <div className="flex flex-col lg:flex-row items-center justify-center gap-20">
         {/* Stack de cartes */}
         <div className="relative w-70 h-100 lg:w-[320px] lg:h-115 shrink-0 mx-auto lg:mx-0">
-          {products.map((p, i) => (
+          {products.map((p, i) => {
+            const EmojiIcon = p.emoji ? icons[p.emoji] : null;
+            return (
             <motion.div
               key={i}
               onClick={() => setIndex(i)}
@@ -78,11 +81,13 @@ export default function ProductsSection() {
                       className="object-cover"
                     />
                   ) : (
-                    <span className="text-[80px] leading-none">{p.emoji}</span>
+                    EmojiIcon && (
+                      <EmojiIcon size={80} strokeWidth={1.25} className="text-[#7B1C1C]/70" />
+                    )
                   )}
                   {p.badge && (
                     <span
-                      className="absolute top-3 right-3 text-white text-[9px] font-medium rounded-full px-2.5 py-1 tracking-wide z-10"
+                      className="absolute top-3 right-3 text-white text-[11px] font-medium rounded-full px-2.5 py-1 tracking-wide z-10"
                       style={{ background: p.badgeBg }}
                     >
                       {p.badge}
@@ -95,12 +100,13 @@ export default function ProductsSection() {
                 </div>
               </div>
             </motion.div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Description desktop */}
         <div className="hidden lg:flex flex-col max-w-sm gap-4">
-          <p className="text-[10px] font-medium text-[#7B1C1C]/45 tracking-[0.12em] uppercase">
+          <p className="text-[11px] font-medium text-[#7B1C1C]/45 tracking-[0.12em] uppercase">
             Produit {String(index + 1).padStart(2, "0")} /{" "}
             {String(products.length).padStart(2, "0")}
           </p>
@@ -144,14 +150,14 @@ export default function ProductsSection() {
         </div>
       </div>
 
-      <p className="text-center text-[11px] text-[#7B1C1C]/45 mt-8 tracking-wide">
+      <p className="text-center text-[13px] text-[#7B1C1C]/45 mt-8 tracking-wide">
         Cliquez sur une carte ou naviguez avec les flèches
       </p>
 
       <div className="flex justify-center mt-6">
         <Link
           href="/produits"
-          className="bg-[#7B1C1C] text-white px-6 py-3 rounded-lg text-[13px] font-medium hover:bg-[#6a1717] transition-colors"
+          className="bg-[#7B1C1C] text-white px-6 py-3 rounded-lg text-[15px] font-medium hover:bg-[#6a1717] transition-colors"
         >
           Voir tous les produits
         </Link>

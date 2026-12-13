@@ -22,13 +22,13 @@ export default function HeroSection() {
         className="relative z-2 px-8 md:px-10 pb-12 max-w-7xl mx-auto w-full"
       >
         <div className="backdrop-blur-md bg-black/25 border border-white/10 rounded-2xl p-6 max-w-lg">
-          <span className="inline-block bg-white/15 border border-white/30 text-white/90 text-[10px] font-medium tracking-[0.12em] uppercase rounded-full px-3.5 py-1 mb-4">
+          <span className="inline-block bg-white/15 border border-white/30 text-white/90 text-[11px] font-medium tracking-[0.12em] uppercase rounded-full px-3.5 py-1 mb-4">
             Catalogue complet
           </span>
           <h1 className="font-serif text-[38px] md:text-[48px] font-semibold text-white leading-[1.15] mb-3">
             Nos <em className="text-[#FAD060] not-italic">produits</em> laitiers
           </h1>
-          <p className="text-[14px] text-white/75 leading-relaxed max-w-120">
+          <p className="text-[15px] text-white/75 leading-relaxed max-w-120">
             Découvrez toute notre gamme de produits laitiers authentiques,
             fabriqués à partir du lait local nigérien de qualité supérieure.
           </p>
@@ -40,7 +40,7 @@ export default function HeroSection() {
             ].map((stat) => (
               <div key={stat.label}>
                 <div className="text-[#FAD060] text-lg font-bold leading-none">{stat.val}</div>
-                <div className="text-[10px] text-white/55 mt-0.5">{stat.label}</div>
+                <div className="text-[11px] text-white/55 mt-0.5">{stat.label}</div>
               </div>
             ))}
           </div>

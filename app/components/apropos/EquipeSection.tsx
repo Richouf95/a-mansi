@@ -36,7 +36,7 @@ export default function EquipeSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Les personnes
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -61,10 +61,10 @@ export default function EquipeSection() {
               {e.initiale}
             </div>
             <div className="font-serif text-[17px] text-[#2C1A0E] mb-1">{e.nom}</div>
-            <div className="text-[11px] text-[#9a7a6a] font-medium uppercase tracking-wide mb-3">
+            <div className="text-[13px] text-[#9a7a6a] font-medium uppercase tracking-wide mb-3">
               {e.role}
             </div>
-            <p className="text-[13px] text-[#5a3a2a] leading-[1.8]">{e.desc}</p>
+            <p className="text-[15px] text-[#5a3a2a] leading-[1.8]">{e.desc}</p>
           </motion.div>
         ))}
       </div>

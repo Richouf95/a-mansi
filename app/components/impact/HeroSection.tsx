@@ -26,7 +26,7 @@ export default function HeroSection() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl"
         >
-          <span className="inline-flex items-center gap-2 text-[11px] font-medium text-white/70 tracking-[0.15em] uppercase border border-white/20 bg-white/8 px-3.5 py-1.5 rounded-full mb-6">
+          <span className="inline-flex items-center gap-2 text-[13px] font-medium text-white/70 tracking-[0.15em] uppercase border border-white/20 bg-white/8 px-3.5 py-1.5 rounded-full mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-[#A8E060]" />
             Réalisations & objectifs
           </span>
@@ -54,8 +54,8 @@ export default function HeroSection() {
               className="bg-white/8 border border-white/12 rounded-2xl px-5 py-4 backdrop-blur-sm"
             >
               <div className="text-[#FAD060] text-[28px] font-bold leading-none mb-1">{s.val}</div>
-              <div className="text-white text-[13px] font-medium leading-snug">{s.label}</div>
-              <div className="text-white/40 text-[11px] mt-0.5">{s.sub}</div>
+              <div className="text-white text-[15px] font-medium leading-snug">{s.label}</div>
+              <div className="text-white/40 text-[13px] mt-0.5">{s.sub}</div>
             </div>
           ))}
         </motion.div>

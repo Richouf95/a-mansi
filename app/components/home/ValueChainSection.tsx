@@ -1,10 +1,11 @@
 "use client";
 
 import { motion } from "motion/react";
+import { Milk, FlaskConical, CheckCircle2, Truck, Store, Smile } from "lucide-react";
 
 const chainSteps = [
   {
-    emoji: "🐄",
+    emoji: Milk,
     name: "Éleveurs",
     sub: "Collecte du lait brut",
     iconBg: "rgba(90,140,26,0.4)",
@@ -14,7 +15,7 @@ const chainSteps = [
     detail: "20+ éleveurs partenaires dans les régions de Tillabéri et Dosso. Collecte quotidienne avec suivi qualité sur Proxilait.",
   },
   {
-    emoji: "⚗️",
+    emoji: FlaskConical,
     name: "Transformation",
     sub: "Atelier A'mansi",
     iconBg: "rgba(232,112,32,0.4)",
@@ -24,7 +25,7 @@ const chainSteps = [
     detail: "Transformation artisanale en fromage, yaourt, Kindirmou et lait fermenté selon les normes sanitaires locales.",
   },
   {
-    emoji: "✅",
+    emoji: CheckCircle2,
     name: "Contrôle qualité",
     sub: "Traçabilité & normes",
     iconBg: "rgba(255,255,255,0.12)",
@@ -34,7 +35,7 @@ const chainSteps = [
     detail: "Chaque lot est référencé. Les consommateurs peuvent scanner le produit pour tracer son origine.",
   },
   {
-    emoji: "🚚",
+    emoji: Truck,
     name: "Distribution",
     sub: "Niamey et régions",
     iconBg: "rgba(250,200,80,0.25)",
@@ -44,7 +45,7 @@ const chainSteps = [
     detail: "Livraisons planifiées via Proxilait. Couverture de Niamey et des régions environnantes.",
   },
   {
-    emoji: "🏪",
+    emoji: Store,
     name: "Points de vente",
     sub: "Marchés & épiceries",
     iconBg: "rgba(255,255,255,0.12)",
@@ -54,7 +55,7 @@ const chainSteps = [
     detail: "Présence dans les principaux marchés de Niamey et les épiceries de proximité.",
   },
   {
-    emoji: "😊",
+    emoji: Smile,
     name: "Consommateurs",
     sub: "Familles nigériennes",
     iconBg: "rgba(90,140,26,0.4)",
@@ -75,13 +76,13 @@ export default function ValueChainSection() {
         transition={{ duration: 0.6 }}
         className="mb-9 text-center max-w-2xl mx-auto"
       >
-        <div className="text-[10px] font-medium text-white/50 tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-white/50 tracking-[0.12em] uppercase mb-2">
           De la source à la table
         </div>
         <h2 className="font-serif text-[28px] text-white mb-1.5">
           Une chaîne de valeur intégrée
         </h2>
-        <p className="text-[13px] text-white/65">
+        <p className="text-[15px] text-white/65">
           Chaque maillon est suivi, valorisé et connecté grâce à Proxilait
         </p>
       </motion.div>
@@ -110,24 +111,24 @@ export default function ValueChainSection() {
                 >
                   <div className="flex items-start justify-between mb-3">
                     <div
-                      className="w-11 h-11 rounded-xl flex items-center justify-center text-xl border border-white/20"
+                      className="w-11 h-11 rounded-xl flex items-center justify-center text-white border border-white/20"
                       style={{ background: s.iconBg }}
                     >
-                      {s.emoji}
+                      <s.emoji size={20} strokeWidth={1.75} />
                     </div>
-                    <span className="text-[10px] text-white/30 font-medium">
+                    <span className="text-[11px] text-white/30 font-medium">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                   </div>
                   <div className="text-[15px] font-medium text-white">{s.name}</div>
-                  <div className="text-[11px] text-white/55 mt-1">{s.sub}</div>
+                  <div className="text-[13px] text-white/55 mt-1">{s.sub}</div>
                   <span
-                    className="inline-block mt-3 text-[10px] px-2 py-0.5 rounded-full"
+                    className="inline-block mt-3 text-[11px] px-2 py-0.5 rounded-full"
                     style={{ background: s.badgeBg, color: s.badgeColor }}
                   >
                     {s.badge}
                   </span>
-                  <p className="text-[11px] text-white/50 mt-3 leading-relaxed">{s.detail}</p>
+                  <p className="text-[13px] text-white/50 mt-3 leading-relaxed">{s.detail}</p>
                 </div>
               </motion.div>
             );

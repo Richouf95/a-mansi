@@ -18,14 +18,14 @@ export default function DownloadSection() {
           transition={{ duration: 0.6 }}
           className="lg:col-span-2"
         >
-          <div className="text-[10px] font-medium text-[#A8E060] tracking-[0.15em] uppercase mb-3">
+          <div className="text-[11px] font-medium text-[#A8E060] tracking-[0.15em] uppercase mb-3">
             Disponible maintenant
           </div>
           <h2 className="font-serif text-[32px] md:text-[42px] text-white leading-[1.15] mb-4">
             Rejoignez la filière <br />
             <em className="text-[#FAD060] not-italic">intelligente</em>
           </h2>
-          <p className="text-[14px] text-white/55 leading-relaxed mb-8 max-w-lg">
+          <p className="text-[15px] text-white/55 leading-relaxed mb-8 max-w-lg">
             Téléchargez Proxilait gratuitement, créez votre profil selon votre rôle et commencez à transformer votre quotidien dans la filière laitière nigérienne.
           </p>
 
@@ -33,7 +33,7 @@ export default function DownloadSection() {
             <AppStoreButtons dark />
           </div>
 
-          <p className="text-[12px] text-white/30">Ou scannez le QR code →</p>
+          <p className="text-[13px] text-white/30">Ou scannez le QR code →</p>
         </motion.div>
 
         <motion.div
@@ -55,10 +55,10 @@ export default function DownloadSection() {
             </div>
           </div>
           <div className="text-center">
-            <p className="text-white/70 text-[12px] font-medium tracking-wide uppercase mb-1">
+            <p className="text-white/70 text-[13px] font-medium tracking-wide uppercase mb-1">
               Scannez pour télécharger
             </p>
-            <p className="text-white/30 text-[11px]">iOS & Android</p>
+            <p className="text-white/30 text-[13px]">iOS & Android</p>
           </div>
         </motion.div>
       </div>

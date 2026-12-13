@@ -30,7 +30,7 @@ export default function ArticleHero({ article }: { article: Article }) {
       >
         <Link
           href="/#actualites"
-          className="inline-flex items-center gap-2 text-[12px] text-white/50 hover:text-white/80 transition-colors mb-6"
+          className="inline-flex items-center gap-2 text-[13px] text-white/50 hover:text-white/80 transition-colors mb-6"
         >
           <ArrowLeft size={14} />
           Actualités
@@ -38,16 +38,16 @@ export default function ArticleHero({ article }: { article: Article }) {
 
         <div className="flex items-center gap-3 mb-4 flex-wrap">
           <span
-            className="text-[11px] font-medium px-3 py-1 rounded-full"
+            className="text-[13px] font-medium px-3 py-1 rounded-full"
             style={{ background: article.tagBg, color: article.tagColor }}
           >
             {article.tag}
           </span>
-          <span className="flex items-center gap-1.5 text-[12px] text-white/45">
+          <span className="flex items-center gap-1.5 text-[13px] text-white/45">
             <Calendar size={12} />
             {article.date}
           </span>
-          <span className="flex items-center gap-1.5 text-[12px] text-white/45">
+          <span className="flex items-center gap-1.5 text-[13px] text-white/45">
             <Clock size={12} />
             {article.readTime} de lecture
           </span>
