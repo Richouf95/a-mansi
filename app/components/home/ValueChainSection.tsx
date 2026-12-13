@@ -21,7 +21,7 @@ const chainSteps = [
     badge: "Production",
     badgeBg: "rgba(232,112,32,0.3)",
     badgeColor: "#F4A460",
-    detail: "Transformation artisanale en fromage, yaourt, hindirmou et lait fermenté selon les normes sanitaires locales.",
+    detail: "Transformation artisanale en fromage, yaourt, Kindirmou et lait fermenté selon les normes sanitaires locales.",
   },
   {
     emoji: "✅",

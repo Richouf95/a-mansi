@@ -6,11 +6,11 @@ import Link from "next/link";
 
 const smallNews = [
   {
-    slug: "lancement-hindirmou",
+    slug: "lancement-Kindirmou",
     tag: "Produits",
     tagBg: "#EAF3DE",
     tagColor: "#3B6D11",
-    title: "Lancement du Hindirmou — le beurre traditionnel nigérien en pot",
+    title: "Lancement du Kindirmou — le beurre traditionnel nigérien en pot",
     date: "28 fév. 2025",
   },
   {

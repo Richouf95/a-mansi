@@ -1,12 +1,13 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 
 const partenaires = [
-  { emoji: "🏛️", label: "Ministère de l'Élevage", type: "Institutionnel" },
-  { emoji: "🌍", label: "FAO Niger", type: "International" },
-  { emoji: "🤝", label: "AREN", type: "Réseau éleveurs" },
-  { emoji: "🏗️", label: "PNUD Niger", type: "Nations Unies" },
+  { logo: "/images/partners/ansi.png", label: "ANSI", type: "Numérique", url: "https://ansi.ne/" },
+  { logo: "/images/partners/rbm.webp", label: "RBM", type: "Réseau éleveurs", url: "https://www.maroobe.com/" },
+  { logo: "/images/partners/enabel.png", label: "Enabel", type: "Coopération belge", url: "https://www.enabel.be/fr/" },
+  { logo: "/images/partners/reca.png", label: "RECA Niger", type: "Institution agricole", url: "https://reca-niger.org/" },
 ];
 
 export default function PartenairesSection() {
@@ -46,18 +47,27 @@ export default function PartenairesSection() {
           className="grid grid-cols-2 gap-3"
         >
           {partenaires.map((p, i) => (
-            <motion.div
+            <motion.a
               key={i}
+              href={p.url}
+              target="_blank"
+              rel="noopener noreferrer"
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.07 }}
-              className="bg-white/7 border border-white/10 rounded-2xl p-5 flex flex-col gap-2"
+              className="bg-white/7 border border-white/10 rounded-2xl p-3 grid grid-cols-3 gap-3 items-center"
             >
-              <span className="text-2xl">{p.emoji}</span>
-              <span className="text-[13px] font-medium text-white leading-snug">{p.label}</span>
-              <span className="text-[11px] text-white/40">{p.type}</span>
-            </motion.div>
+              <div className="relative col-span-1 aspect-square bg-white rounded-md">
+                <div className="absolute inset-1.5">
+                  <Image src={p.logo} alt={p.label} fill sizes="200px" className="object-contain" />
+                </div>
+              </div>
+              <div className="col-span-2 flex flex-col gap-0.5">
+                <span className="text-[13px] font-medium text-white leading-snug">{p.label}</span>
+                <span className="text-[11px] text-white/40">{p.type}</span>
+              </div>
+            </motion.a>
           ))}
         </motion.div>
       </div>
