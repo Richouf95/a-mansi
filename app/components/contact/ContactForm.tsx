@@ -36,6 +36,7 @@ const infos = [
     icon: Phone,
     label: "Téléphone",
     value: "+227 87 51 11 11",
+    href: "tel:+22787511111",
     sub: "Lun – Sam, 8h – 18h",
     color: "#5A8C1A",
     colorBg: "rgba(90,140,26,0.07)",
@@ -44,6 +45,7 @@ const infos = [
     icon: Mail,
     label: "Email",
     value: "societeamansi@gmail.com",
+    href: "mailto:societeamansi@gmail.com",
     sub: "Réponse sous 24h",
     color: "#E87020",
     colorBg: "rgba(232,112,32,0.07)",
@@ -90,7 +92,7 @@ export default function ContactForm() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-3"
+          className="order-2 lg:order-0 lg:col-span-3"
         >
           {sent ? (
             <motion.div
@@ -232,32 +234,38 @@ export default function ContactForm() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.15 }}
-          className="lg:col-span-2 flex flex-col gap-4 lg:pt-16"
+          className="order-1 lg:order-0 lg:col-span-2 flex flex-col gap-4 lg:pt-16"
         >
-          {infos.map((info, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, x: 16 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: i * 0.08 }}
-              className="flex items-start gap-4 p-5 rounded-2xl border border-[#7B1C1C]/8 bg-[#F5F0E8]"
-            >
-              <div
-                className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
-                style={{ background: info.colorBg }}
+          {infos.map((info, i) => {
+            const Wrapper = info.href ? motion.a : motion.div;
+            return (
+              <Wrapper
+                key={i}
+                href={info.href}
+                initial={{ opacity: 0, x: 16 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: i * 0.08 }}
+                className={`flex items-start gap-4 p-5 rounded-2xl border border-[#7B1C1C]/8 bg-[#F5F0E8] ${
+                  info.href ? "hover:bg-white hover:border-[#7B1C1C]/15 transition-colors cursor-pointer" : ""
+                }`}
               >
-                <info.icon size={18} style={{ color: info.color }} />
-              </div>
-              <div>
-                <div className="text-[13px] font-medium text-[#9a7a6a] tracking-wide uppercase mb-0.5">
-                  {info.label}
+                <div
+                  className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                  style={{ background: info.colorBg }}
+                >
+                  <info.icon size={18} style={{ color: info.color }} />
                 </div>
-                <div className="text-[15px] font-medium text-[#2C1A0E]">{info.value}</div>
-                <div className="text-[13px] text-[#9a7a6a] mt-0.5">{info.sub}</div>
-              </div>
-            </motion.div>
-          ))}
+                <div>
+                  <div className="text-[13px] font-medium text-[#9a7a6a] tracking-wide uppercase mb-0.5">
+                    {info.label}
+                  </div>
+                  <div className="text-[15px] font-medium text-[#2C1A0E]">{info.value}</div>
+                  <div className="text-[13px] text-[#9a7a6a] mt-0.5">{info.sub}</div>
+                </div>
+              </Wrapper>
+            );
+          })}
         </motion.div>
       </div>
     </section>
