@@ -36,5 +36,5 @@ export const CONTACT = {
 export const SITE = {
   name: "A'mansi",
   tagline: "Le bon goût du lait local",
-  baseUrl: "https://amansi.ne",
+  baseUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://amansi.ne",
 } as const;

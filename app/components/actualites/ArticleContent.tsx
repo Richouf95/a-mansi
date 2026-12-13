@@ -1,9 +1,48 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "motion/react";
 import type { Article } from "@/app/actualites/data";
+import { SITE } from "@/app/lib/constants";
 
 export default function ArticleContent({ article }: { article: Article }) {
+  const [copied, setCopied] = useState(false);
+  const articleUrl = `${SITE.baseUrl}/actualites/${article.slug}`;
+
+  const shareOptions = [
+    {
+      id: "copy",
+      label: copied ? "Lien copié !" : "Copier le lien",
+      icon: copied ? "✅" : "🔗",
+      onClick: async () => {
+        await navigator.clipboard.writeText(articleUrl);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+      },
+    },
+    {
+      id: "whatsapp",
+      label: "WhatsApp",
+      icon: "💬",
+      onClick: () => {
+        const text = `${article.title} — ${articleUrl}`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+      },
+    },
+    {
+      id: "facebook",
+      label: "Facebook",
+      icon: "📘",
+      onClick: () => {
+        window.open(
+          `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(articleUrl)}`,
+          "_blank",
+          "noopener,noreferrer"
+        );
+      },
+    },
+  ];
+
   return (
     <section className="bg-white py-14 px-8 md:px-12">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
@@ -102,13 +141,10 @@ export default function ArticleContent({ article }: { article: Article }) {
               Partager
             </div>
             <div className="flex flex-col gap-2">
-              {[
-                { label: "Copier le lien", icon: "🔗" },
-                { label: "WhatsApp", icon: "💬" },
-                { label: "Facebook", icon: "📘" },
-              ].map((s) => (
+              {shareOptions.map((s) => (
                 <button
-                  key={s.label}
+                  key={s.id}
+                  onClick={s.onClick}
                   className="flex items-center gap-3 text-[13px] text-white/70 hover:text-white transition-colors cursor-pointer py-1"
                 >
                   <span>{s.icon}</span>

@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import CTABanner from "@/app/components/ui/CTABanner";
+import { buildMetadata } from "@/app/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Notre impact",
   description: "A'mansi mesure son impact économique, social, environnemental et numérique. Découvrez nos réalisations, nos objectifs 2025-2026 et les témoignages des éleveurs partenaires.",
-  openGraph: {
-    title: "Notre impact — A'mansi",
-    description: "20+ éleveurs partenaires, 500L collectés par jour, 3 régions couvertes. Un impact réel, mesurable et humain au Niger.",
-    url: "https://amansi.ne/impact",
-  },
-};
+  socialTitle: "Notre impact — A'mansi",
+  socialDescription: "20+ éleveurs partenaires, 500L collectés par jour, 3 régions couvertes. Un impact réel, mesurable et humain au Niger.",
+  path: "/impact",
+});
 import HeroSection from "@/app/components/impact/HeroSection";
 import AxesSection from "@/app/components/impact/AxesSection";
 import ObjectifsSection from "@/app/components/impact/ObjectifsSection";
