@@ -1,12 +1,17 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 
 const partenaires = [
-  { emoji: "🏛️", label: "Ministère de l'Élevage", type: "Institutionnel" },
-  { emoji: "🌍", label: "FAO Niger", type: "International" },
-  { emoji: "🤝", label: "AREN", type: "Réseau éleveurs" },
-  { emoji: "🏗️", label: "PNUD Niger", type: "Nations Unies" },
+  { logo: "/images/partners/ansi.png", label: "ANSI", type: "Numérique", url: "https://ansi.ne/" },
+  { logo: "/images/partners/enabel.png", label: "Enabel", type: "Coopération belge", url: "https://www.enabel.be/fr/" },
+  { logo: "/images/partners/cisv.jpeg", label: "CISV", type: "ONG internationale", url: "https://cisvto.org/" },
+  { logo: "/images/partners/africa70.jpeg", label: "Africa '70", type: "ONG internationale", url: "https://www.africa70.org/" },
+  { logo: "/images/partners/reca.png", label: "RECA Niger", type: "Institution agricole", url: "https://reca-niger.org/" },
+  { logo: "/images/partners/ip-lait.png", label: "IP Lait", type: "Interprofession", url: "https://www.ip-lait.ch/fr/" },
+  { logo: "/images/partners/rbm.webp", label: "RBM", type: "Réseau éleveurs", url: "https://www.maroobe.com/" },
+  { logo: "/images/partners/snv.png", label: "SNV", type: "Coopération néerlandaise", url: "https://www.snv.org/" },
 ];
 
 export default function PartenairesSection() {
@@ -46,18 +51,23 @@ export default function PartenairesSection() {
           className="grid grid-cols-2 gap-3"
         >
           {partenaires.map((p, i) => (
-            <motion.div
+            <motion.a
               key={i}
+              href={p.url}
+              target="_blank"
+              rel="noopener noreferrer"
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.07 }}
               className="bg-white/7 border border-white/10 rounded-2xl p-5 flex flex-col gap-2"
             >
-              <span className="text-2xl">{p.emoji}</span>
+              <div className="relative w-10 h-10 bg-white rounded-md p-1">
+                <Image src={p.logo} alt={p.label} fill sizes="40px" className="object-contain" />
+              </div>
               <span className="text-[13px] font-medium text-white leading-snug">{p.label}</span>
               <span className="text-[11px] text-white/40">{p.type}</span>
-            </motion.div>
+            </motion.a>
           ))}
         </motion.div>
       </div>
