@@ -24,7 +24,7 @@ export default function HistoireSection() {
               A&apos;mansi est née d&apos;un constat : le Niger est un pays d&apos;éleveurs, riche en lait local, mais ses marchés sont inondés de poudre importée. Une aberration économique et culturelle que ses fondateurs ont décidé de corriger.
             </p>
             <p>
-              En partant des savoir-faire ancestraux des femmes peules — le Tchoukou, le Hindirmou, le lait fermenté — l&apos;équipe a construit un atelier de transformation artisanale à Niamey, avec une exigence : chaque produit doit être traçable, abordable et fièrement nigérien.
+              En partant des savoir-faire ancestraux des femmes peules — le Tchoukou, le Kindirmou, le lait fermenté — l&apos;équipe a construit un atelier de transformation artisanale à Niamey, avec une exigence : chaque produit doit être traçable, abordable et fièrement nigérien.
             </p>
             <p>
               Aujourd&apos;hui, A&apos;mansi ne se contente plus de transformer. Elle structure toute une filière — de l&apos;éleveur au consommateur — grâce à des partenariats directs et à une plateforme numérique : Proxilait.

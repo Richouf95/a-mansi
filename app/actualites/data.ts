@@ -59,23 +59,23 @@ export const articles: Article[] = [
     },
   },
   {
-    slug: "lancement-hindirmou",
+    slug: "lancement-Kindirmou",
     tag: "Produits",
     tagBg: "#EAF3DE",
     tagColor: "#3B6D11",
-    title: "Lancement du Hindirmou — le beurre traditionnel nigérien en pot",
+    title: "Lancement du Kindirmou — le beurre traditionnel nigérien en pot",
     excerpt:
-      "A'mansi enrichit sa gamme avec le Hindirmou, beurre de lait traditionnel fabriqué selon la méthode ancestrale des femmes peules du Niger.",
+      "A'mansi enrichit sa gamme avec le Kindirmou, beurre de lait traditionnel fabriqué selon la méthode ancestrale des femmes peules du Niger.",
     date: "28 fév. 2025",
     readTime: "3 min",
     image: "/images/kindirmou.png",
     body: {
-      lead: "Après plusieurs mois de développement et de tests auprès de consommateurs, A'mansi lance officiellement le Hindirmou en pot — un beurre de lait traditionnel nigérien fabriqué selon les techniques ancestrales transmises par les femmes peules.",
+      lead: "Après plusieurs mois de développement et de tests auprès de consommateurs, A'mansi lance officiellement le Kindirmou en pot — un beurre de lait traditionnel nigérien fabriqué selon les techniques ancestrales transmises par les femmes peules.",
       sections: [
         {
           subtitle: "Un produit ancré dans la tradition",
           content:
-            "Le Hindirmou est obtenu par barattage du lait fermenté, une méthode utilisée depuis des générations dans les ménages peuls. Cette technique artisanale donne au beurre un goût intense et une texture unique, incomparables aux beurres industriels.",
+            "Le Kindirmou est obtenu par barattage du lait fermenté, une méthode utilisée depuis des générations dans les ménages peuls. Cette technique artisanale donne au beurre un goût intense et une texture unique, incomparables aux beurres industriels.",
         },
         {
           subtitle: "Une recette valorisée et modernisée",
@@ -85,11 +85,11 @@ export const articles: Article[] = [
         {
           subtitle: "Disponible dès maintenant",
           content:
-            "Le Hindirmou A'mansi est disponible en formats 250g et 500g dans nos points de vente habituels à Niamey. Il rejoindra prochainement le catalogue Proxilait pour une commande à domicile.",
+            "Le Kindirmou A'mansi est disponible en formats 250g et 500g dans nos points de vente habituels à Niamey. Il rejoindra prochainement le catalogue Proxilait pour une commande à domicile.",
         },
       ],
       quote: {
-        text: "Le Hindirmou, c'est notre histoire dans un pot. Chaque cuillère rappelle les saveurs de l'enfance et le savoir-faire de nos mères.",
+        text: "Le Kindirmou, c'est notre histoire dans un pot. Chaque cuillère rappelle les saveurs de l'enfance et le savoir-faire de nos mères.",
         author: "Productrice partenaire, Tillabéri",
       },
       keyFacts: [

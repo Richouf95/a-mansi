@@ -17,12 +17,12 @@ export const metadata: Metadata = {
     template: "%s | A'mansi",
   },
   description:
-    "A'mansi est une laiterie-fromagerie nigérienne qui transforme le lait local en produits artisanaux de qualité : Tchoukou, Hindirmou, yaourts et plus. Filière équitable, traçable et numérisée via Proxilait.",
+    "A'mansi est une laiterie-fromagerie nigérienne qui transforme le lait local en produits artisanaux de qualité : Tchoukou, Kindirmou, yaourts et plus. Filière équitable, traçable et numérisée via Proxilait.",
   keywords: [
     "laiterie Niger",
     "fromagerie Niamey",
     "Tchoukou",
-    "Hindirmou",
+    "Kindirmou",
     "lait local Niger",
     "Proxilait",
     "filière laitière",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     siteName: "A'mansi",
     title: "A'mansi — Laiterie Fromagerie du Niger",
     description:
-      "Produits laitiers artisanaux nigériens — Tchoukou, Hindirmou, yaourts. Une filière équitable du troupeau à l'assiette.",
+      "Produits laitiers artisanaux nigériens — Tchoukou, Kindirmou, yaourts. Une filière équitable du troupeau à l'assiette.",
     images: [
       {
         url: "/images/a-mansi-logo-without-bg.png",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "A'mansi — Laiterie Fromagerie du Niger",
     description:
-      "Produits laitiers artisanaux nigériens — Tchoukou, Hindirmou, yaourts. Une filière équitable du troupeau à l'assiette.",
+      "Produits laitiers artisanaux nigériens — Tchoukou, Kindirmou, yaourts. Une filière équitable du troupeau à l'assiette.",
     images: ["/images/a-mansi-logo-without-bg.png"],
   },
   icons: {
