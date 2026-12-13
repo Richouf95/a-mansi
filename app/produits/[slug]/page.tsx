@@ -6,6 +6,7 @@ import ProductHighlights from "@/app/components/produits/ProductHighlights";
 import NutritionSection from "@/app/components/produits/NutritionSection";
 import RelatedProducts from "@/app/components/produits/RelatedProducts";
 import { allProducts } from "../data";
+import { buildMetadata } from "@/app/lib/metadata";
 
 export async function generateMetadata({
   params,
@@ -16,18 +17,14 @@ export async function generateMetadata({
   const prod = allProducts.find((p) => p.slug === slug);
   if (!prod) return {};
 
-  return {
+  return buildMetadata({
     title: prod.denomination,
     description: `${prod.mode_utilisation} — ${prod.quantite.join(", ")}. Produit artisanal A'mansi fabriqué à Niamey avec du lait local nigérien.`,
-    openGraph: {
-      title: `${prod.denomination} — A'mansi`,
-      description: prod.mode_utilisation,
-      url: `https://amansi.ne/produits/${prod.slug}`,
-      ...(prod.image && {
-        images: [{ url: prod.image, alt: prod.denomination }],
-      }),
-    },
-  };
+    socialTitle: `${prod.denomination} — A'mansi`,
+    socialDescription: prod.mode_utilisation,
+    path: `/produits/${prod.slug}`,
+    image: prod.image ? { url: prod.image, alt: prod.denomination } : undefined,
+  });
 }
 
 export default async function ProduitDetail({

@@ -5,6 +5,7 @@ import ArticleHero from "@/app/components/actualites/ArticleHero";
 import ArticleContent from "@/app/components/actualites/ArticleContent";
 import RelatedArticles from "@/app/components/actualites/RelatedArticles";
 import { articles } from "../data";
+import { buildMetadata } from "@/app/lib/metadata";
 
 export async function generateMetadata({
   params,
@@ -15,19 +16,13 @@ export async function generateMetadata({
   const article = articles.find((a) => a.slug === slug);
   if (!article) return {};
 
-  return {
+  return buildMetadata({
     title: article.title,
     description: article.excerpt,
-    openGraph: {
-      title: article.title,
-      description: article.excerpt,
-      url: `https://amansi.ne/actualites/${article.slug}`,
-      type: "article",
-      ...(article.image && {
-        images: [{ url: article.image, alt: article.title }],
-      }),
-    },
-  };
+    path: `/actualites/${article.slug}`,
+    image: article.image ? { url: article.image, alt: article.title } : undefined,
+    type: "article",
+  });
 }
 
 export default async function ArticleDetail({

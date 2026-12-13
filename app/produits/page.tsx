@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import CTABanner from "@/app/components/ui/CTABanner";
+import { buildMetadata } from "@/app/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Nos produits",
   description: "Découvrez la gamme complète de produits laitiers A'mansi : lait frais, yaourts, Tchoukou, Kindirmou, beurre clarifié. Fabriqués artisanalement à Niamey depuis du lait local nigérien.",
-  openGraph: {
-    title: "Nos produits laitiers — A'mansi",
-    description: "Lait frais, yaourts, Tchoukou, Kindirmou et plus. Des produits artisanaux nigériens fabriqués avec du lait local de qualité.",
-    url: "https://amansi.ne/produits",
-  },
-};
+  socialTitle: "Nos produits laitiers — A'mansi",
+  socialDescription: "Lait frais, yaourts, Tchoukou, Kindirmou et plus. Des produits artisanaux nigériens fabriqués avec du lait local de qualité.",
+  path: "/produits",
+});
 import HeroSection from "@/app/components/produits/HeroSection";
 import CategoriesNav from "@/app/components/produits/CategoriesNav";
 import ProductGrid from "@/app/components/produits/ProductGrid";

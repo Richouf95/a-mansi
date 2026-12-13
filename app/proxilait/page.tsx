@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import CTABanner from "@/app/components/ui/CTABanner";
+import { buildMetadata } from "@/app/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Proxilait",
   description: "Proxilait est l'application mobile d'A'mansi qui connecte éleveurs, transformateurs, distributeurs et consommateurs sur une seule plateforme numérique pour la filière laitière nigérienne.",
-  openGraph: {
-    title: "Proxilait — La filière laitière connectée",
-    description: "Une application, quatre acteurs. Proxilait digitalise la chaîne de valeur du lait nigérien pour plus de transparence et d'efficacité.",
-    url: "https://amansi.ne/proxilait",
-  },
-};
+  socialTitle: "Proxilait — La filière laitière connectée",
+  socialDescription: "Une application, quatre acteurs. Proxilait digitalise la chaîne de valeur du lait nigérien pour plus de transparence et d'efficacité.",
+  path: "/proxilait",
+});
 import HeroSection from "@/app/components/proxilait/HeroSection";
 import RolesSection from "@/app/components/proxilait/RolesSection";
 import FeaturesSection from "@/app/components/proxilait/FeaturesSection";

@@ -2,8 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-
-const BASE_URL = "https://amansi.ne";
+import { SITE } from "./lib/constants";
 
 export const viewport: Viewport = {
   themeColor: "#7B1C1C",
@@ -30,30 +29,30 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "A'mansi" }],
   creator: "A'mansi",
-  metadataBase: new URL(BASE_URL),
+  metadataBase: new URL(SITE.baseUrl),
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    url: BASE_URL,
+    url: SITE.baseUrl,
     siteName: "A'mansi",
     title: "A'mansi — Laiterie Fromagerie du Niger",
     description:
       "Produits laitiers artisanaux nigériens — Tchoukou, Kindirmou, yaourts. Une filière équitable du troupeau à l'assiette.",
     images: [
       {
-        url: "/images/a-mansi-logo-without-bg.png",
-        width: 865,
-        height: 288,
+        url: "/images/og-default.jpg",
+        width: 1536,
+        height: 1024,
         alt: "A'mansi — Laiterie Fromagerie du Niger",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "A'mansi — Laiterie Fromagerie du Niger",
     description:
       "Produits laitiers artisanaux nigériens — Tchoukou, Kindirmou, yaourts. Une filière équitable du troupeau à l'assiette.",
-    images: ["/images/a-mansi-logo-without-bg.png"],
+    images: ["/images/og-default.jpg"],
   },
   icons: {
     icon: [
