@@ -46,7 +46,7 @@ export default function DownloadSection() {
           <div className="bg-white p-4 rounded-3xl shadow-2xl">
             <div className="relative w-44 h-44">
               <Image
-                src="/images/qrcode_www.facebook.com.png"
+                src="/images/qrcode_proxilait.jpeg"
                 alt="QR code Proxilait"
                 fill
                 sizes="200px"

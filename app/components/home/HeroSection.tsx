@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/app/components/ui/AppStoreButtons";
 
 export default function HeroSection() {
   return (
@@ -47,10 +48,15 @@ export default function HeroSection() {
 
         <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
           <div className="flex items-center justify-center md:justify-end text-xs sm:text-sm md:text-base text-white/70 text-center md:text-right">
-            Disponible bientôt sur
+            Disponible sur
           </div>
           <div className="flex justify-center items-center gap-3 w-full">
-            <div className="w-full flex items-center gap-2 bg-white/10 hover:bg-white/20 transition px-3 py-2 rounded-lg">
+            <a
+              href={APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full flex items-center gap-2 bg-white/10 hover:bg-white/20 transition px-3 py-2 rounded-lg"
+            >
               <div className="relative w-6 h-6 shrink-0">
                 <Image src="/images/appstore.png" alt="App Store" fill sizes="24px" />
               </div>
@@ -58,8 +64,13 @@ export default function HeroSection() {
                 <span className="text-[9px] text-white/60">Download on</span>
                 <span className="text-xs text-white font-medium">App Store</span>
               </div>
-            </div>
-            <div className="w-full flex items-center gap-2 bg-white/10 hover:bg-white/20 transition px-3 py-2 rounded-lg">
+            </a>
+            <a
+              href={GOOGLE_PLAY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full flex items-center gap-2 bg-white/10 hover:bg-white/20 transition px-3 py-2 rounded-lg"
+            >
               <div className="relative w-6 h-6 shrink-0">
                 <Image src="/images/play-store.png" alt="Google Play" fill sizes="24px" className="object-contain" />
               </div>
@@ -67,7 +78,7 @@ export default function HeroSection() {
                 <span className="text-[9px] text-white/60">Get it on</span>
                 <span className="text-xs text-white font-medium">Google Play</span>
               </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>

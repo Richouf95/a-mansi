@@ -65,7 +65,7 @@ export default function ProxilaitSection() {
               <div className="bg-white rounded-3xl shadow-xl border border-[#7B1C1C]/10">
                 <div className="relative w-44 h-44">
                   <Image
-                    src="/images/qrcode_www.facebook.com.png"
+                    src="/images/qrcode_proxilait.jpeg"
                     alt="QR code Proxilait"
                     fill
                     sizes="200px"
