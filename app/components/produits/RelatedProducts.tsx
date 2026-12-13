@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "@/app/produits/data";
+import { icons } from "@/app/lib/icons";
 
 export default function RelatedProducts({
   category,
@@ -30,7 +31,9 @@ export default function RelatedProducts({
       </motion.div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {products.map((r, i) => (
+        {products.map((r, i) => {
+          const EmojiIcon = r.emoji ? icons[r.emoji] : null;
+          return (
           <motion.div
             key={r.slug}
             initial={{ opacity: 0, y: 20 }}
@@ -51,9 +54,13 @@ export default function RelatedProducts({
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center">
-                      <span className="text-[56px] group-hover:scale-110 transition-transform duration-300">
-                        {r.emoji}
-                      </span>
+                      {EmojiIcon && (
+                        <EmojiIcon
+                          size={56}
+                          strokeWidth={1.25}
+                          className="text-[#7B1C1C]/70 group-hover:scale-110 transition-transform duration-300"
+                        />
+                      )}
                     </div>
                   )}
                   {r.badge && (
@@ -80,7 +87,8 @@ export default function RelatedProducts({
               </div>
             </Link>
           </motion.div>
-        ))}
+          );
+        })}
       </div>
     </section>
   );

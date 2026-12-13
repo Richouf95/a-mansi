@@ -3,6 +3,7 @@
 import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
+import { Newspaper } from "lucide-react";
 import type { Article } from "@/app/actualites/data";
 
 export default function RelatedArticles({ articles }: { articles: Article[] }) {
@@ -44,7 +45,9 @@ export default function RelatedArticles({ articles }: { articles: Article[] }) {
                       className="object-cover group-hover:scale-110 transition-transform duration-500"
                     />
                   ) : (
-                    <div className="w-full h-full flex items-center justify-center text-2xl">📰</div>
+                    <div className="w-full h-full flex items-center justify-center text-[#7B1C1C]/40">
+                      <Newspaper size={24} strokeWidth={1.25} />
+                    </div>
                   )}
                 </div>
                 <div className="flex-1 min-w-0">

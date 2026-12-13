@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import { motion } from "motion/react";
+import { Milk, FlaskConical, Truck, Smile } from "lucide-react";
 
 const roles = [
   {
     key: "eleveurs",
     label: "Éleveurs",
-    emoji: "🐄",
+    emoji: Milk,
     color: "#5A8C1A",
     colorBg: "rgba(90,140,26,0.08)",
     colorBorder: "rgba(90,140,26,0.2)",
@@ -23,7 +24,7 @@ const roles = [
   {
     key: "transformateurs",
     label: "Transformateurs",
-    emoji: "⚗️",
+    emoji: FlaskConical,
     color: "#E87020",
     colorBg: "rgba(232,112,32,0.08)",
     colorBorder: "rgba(232,112,32,0.2)",
@@ -39,7 +40,7 @@ const roles = [
   {
     key: "distributeurs",
     label: "Distributeurs",
-    emoji: "🚚",
+    emoji: Truck,
     color: "#FAD060",
     colorBg: "rgba(250,208,96,0.1)",
     colorBorder: "rgba(250,208,96,0.3)",
@@ -55,7 +56,7 @@ const roles = [
   {
     key: "consommateurs",
     label: "Consommateurs",
-    emoji: "😊",
+    emoji: Smile,
     color: "#7B1C1C",
     colorBg: "rgba(123,28,28,0.06)",
     colorBorder: "rgba(123,28,28,0.15)",
@@ -102,7 +103,7 @@ export default function RolesSection() {
                 : { background: "rgba(123,28,28,0.06)", color: "#7B1C1C" }
             }
           >
-            <span>{r.emoji}</span>
+            <r.emoji size={16} strokeWidth={2} />
             {r.label}
           </button>
         ))}
@@ -121,7 +122,7 @@ export default function RolesSection() {
             style={{ background: r.colorBg, borderColor: r.colorBorder }}
           >
             <div>
-              <div className="text-4xl mb-4">{r.emoji}</div>
+              <r.emoji size={40} strokeWidth={1.5} className="mb-4" style={{ color: r.color }} />
               <h3 className="font-serif text-[26px] text-[#2C1A0E] mb-3 leading-snug">
                 {r.headline}
               </h3>

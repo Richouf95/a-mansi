@@ -1,10 +1,11 @@
 "use client";
 
 import { motion } from "motion/react";
+import { Milk, FlaskConical, CheckCircle2, Truck, Store, Smile } from "lucide-react";
 
 const chainSteps = [
   {
-    emoji: "🐄",
+    emoji: Milk,
     name: "Éleveurs",
     sub: "Collecte du lait brut",
     iconBg: "rgba(90,140,26,0.4)",
@@ -14,7 +15,7 @@ const chainSteps = [
     detail: "20+ éleveurs partenaires dans les régions de Tillabéri et Dosso. Collecte quotidienne avec suivi qualité sur Proxilait.",
   },
   {
-    emoji: "⚗️",
+    emoji: FlaskConical,
     name: "Transformation",
     sub: "Atelier A'mansi",
     iconBg: "rgba(232,112,32,0.4)",
@@ -24,7 +25,7 @@ const chainSteps = [
     detail: "Transformation artisanale en fromage, yaourt, Kindirmou et lait fermenté selon les normes sanitaires locales.",
   },
   {
-    emoji: "✅",
+    emoji: CheckCircle2,
     name: "Contrôle qualité",
     sub: "Traçabilité & normes",
     iconBg: "rgba(255,255,255,0.12)",
@@ -34,7 +35,7 @@ const chainSteps = [
     detail: "Chaque lot est référencé. Les consommateurs peuvent scanner le produit pour tracer son origine.",
   },
   {
-    emoji: "🚚",
+    emoji: Truck,
     name: "Distribution",
     sub: "Niamey et régions",
     iconBg: "rgba(250,200,80,0.25)",
@@ -44,7 +45,7 @@ const chainSteps = [
     detail: "Livraisons planifiées via Proxilait. Couverture de Niamey et des régions environnantes.",
   },
   {
-    emoji: "🏪",
+    emoji: Store,
     name: "Points de vente",
     sub: "Marchés & épiceries",
     iconBg: "rgba(255,255,255,0.12)",
@@ -54,7 +55,7 @@ const chainSteps = [
     detail: "Présence dans les principaux marchés de Niamey et les épiceries de proximité.",
   },
   {
-    emoji: "😊",
+    emoji: Smile,
     name: "Consommateurs",
     sub: "Familles nigériennes",
     iconBg: "rgba(90,140,26,0.4)",
@@ -110,10 +111,10 @@ export default function ValueChainSection() {
                 >
                   <div className="flex items-start justify-between mb-3">
                     <div
-                      className="w-11 h-11 rounded-xl flex items-center justify-center text-xl border border-white/20"
+                      className="w-11 h-11 rounded-xl flex items-center justify-center text-white border border-white/20"
                       style={{ background: s.iconBg }}
                     >
-                      {s.emoji}
+                      <s.emoji size={20} strokeWidth={1.75} />
                     </div>
                     <span className="text-[11px] text-white/30 font-medium">
                       {String(i + 1).padStart(2, "0")}

@@ -2,8 +2,11 @@
 
 import { useState } from "react";
 import { motion } from "motion/react";
+import { Link2, Check } from "lucide-react";
 import type { Article } from "@/app/actualites/data";
 import { SITE } from "@/app/lib/constants";
+import { icons } from "@/app/lib/icons";
+import { WhatsAppIcon, FacebookIcon } from "@/app/components/ui/BrandIcons";
 
 export default function ArticleContent({ article }: { article: Article }) {
   const [copied, setCopied] = useState(false);
@@ -13,7 +16,7 @@ export default function ArticleContent({ article }: { article: Article }) {
     {
       id: "copy",
       label: copied ? "Lien copié !" : "Copier le lien",
-      icon: copied ? "✅" : "🔗",
+      icon: copied ? Check : Link2,
       onClick: async () => {
         await navigator.clipboard.writeText(articleUrl);
         setCopied(true);
@@ -23,7 +26,7 @@ export default function ArticleContent({ article }: { article: Article }) {
     {
       id: "whatsapp",
       label: "WhatsApp",
-      icon: "💬",
+      icon: WhatsAppIcon,
       onClick: () => {
         const text = `${article.title} — ${articleUrl}`;
         window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
@@ -32,7 +35,7 @@ export default function ArticleContent({ article }: { article: Article }) {
     {
       id: "facebook",
       label: "Facebook",
-      icon: "📘",
+      icon: FacebookIcon,
       onClick: () => {
         window.open(
           `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(articleUrl)}`,
@@ -112,15 +115,18 @@ export default function ArticleContent({ article }: { article: Article }) {
               En bref
             </div>
             <div className="flex flex-col divide-y divide-[#7B1C1C]/8">
-              {article.body.keyFacts.map((f, i) => (
+              {article.body.keyFacts.map((f, i) => {
+                const Icon = icons[f.icon];
+                return (
                 <div key={i} className="flex items-center gap-4 py-3.5 first:pt-0 last:pb-0">
-                  <span className="text-xl shrink-0">{f.icon}</span>
+                  <Icon size={20} strokeWidth={1.75} className="shrink-0 text-[#7B1C1C]" />
                   <div>
                     <div className="text-[13px] text-[#9a7a6a] mb-0.5">{f.label}</div>
                     <div className="text-[15px] font-medium text-[#2C1A0E]">{f.value}</div>
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
           </div>
 
@@ -147,7 +153,7 @@ export default function ArticleContent({ article }: { article: Article }) {
                   onClick={s.onClick}
                   className="flex items-center gap-3 text-[15px] text-white/70 hover:text-white transition-colors cursor-pointer py-1"
                 >
-                  <span>{s.icon}</span>
+                  <s.icon size={18} />
                   {s.label}
                 </button>
               ))}

@@ -1,12 +1,13 @@
 "use client";
 
 import { motion } from "motion/react";
+import { Milk, Microscope, FlaskConical, Truck } from "lucide-react";
 
 const steps = [
-  { num: "01", title: "Collecte", desc: "Collecte quotidienne du lait frais auprès de nos éleveurs partenaires certifiés", emoji: "🐄" },
-  { num: "02", title: "Contrôle", desc: "Analyse et contrôle qualité à chaque étape de la production", emoji: "🔬" },
-  { num: "03", title: "Transformation", desc: "Transformation selon des processus rigoureux et des recettes traditionnelles", emoji: "⚗️" },
-  { num: "04", title: "Distribution", desc: "Livraison rapide pour garantir la fraîcheur jusqu'au consommateur", emoji: "🚚" },
+  { num: "01", title: "Collecte", desc: "Collecte quotidienne du lait frais auprès de nos éleveurs partenaires certifiés", emoji: Milk },
+  { num: "02", title: "Contrôle", desc: "Analyse et contrôle qualité à chaque étape de la production", emoji: Microscope },
+  { num: "03", title: "Transformation", desc: "Transformation selon des processus rigoureux et des recettes traditionnelles", emoji: FlaskConical },
+  { num: "04", title: "Distribution", desc: "Livraison rapide pour garantir la fraîcheur jusqu'au consommateur", emoji: Truck },
 ];
 
 export default function QualiteSection() {
@@ -37,8 +38,8 @@ export default function QualiteSection() {
             transition={{ duration: 0.5, delay: i * 0.1 }}
             className="text-center"
           >
-            <div className="w-14 h-14 rounded-full bg-white/10 border border-white/20 mx-auto mb-4 flex items-center justify-center text-2xl">
-              {step.emoji}
+            <div className="w-14 h-14 rounded-full bg-white/10 border border-white/20 mx-auto mb-4 flex items-center justify-center text-white">
+              <step.emoji size={26} strokeWidth={1.75} />
             </div>
             <div className="font-serif text-[#FAD060] text-[13px] font-medium tracking-[0.12em] mb-1">{step.num}</div>
             <div className="font-serif text-white text-[17px] mb-2">{step.title}</div>

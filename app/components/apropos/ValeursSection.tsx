@@ -1,31 +1,32 @@
 "use client";
 
 import { motion } from "motion/react";
+import { Handshake, Sprout, Microscope, Lightbulb } from "lucide-react";
 
 const valeurs = [
   {
-    icon: "🤝",
+    icon: Handshake,
     title: "Équité",
     desc: "Chaque acteur de la filière — éleveur, transformateur, distributeur — mérite une rémunération juste et transparente. Nous refusons l'exploitation à n'importe quel maillon.",
     color: "#E87020",
     colorBg: "rgba(232,112,32,0.07)",
   },
   {
-    icon: "🌱",
+    icon: Sprout,
     title: "Ancrage local",
     desc: "Nos produits, nos recettes et nos méthodes sont nigériens. Nous valorisons le savoir-faire traditionnel plutôt que de l'importer ou de le remplacer.",
     color: "#5A8C1A",
     colorBg: "rgba(90,140,26,0.07)",
   },
   {
-    icon: "🔬",
+    icon: Microscope,
     title: "Rigueur",
     desc: "L'artisanat n'exclut pas l'exigence. Chaque produit respecte des standards stricts d'hygiène, de qualité et de traçabilité — du troupeau à l'assiette.",
     color: "#7B1C1C",
     colorBg: "rgba(123,28,28,0.06)",
   },
   {
-    icon: "💡",
+    icon: Lightbulb,
     title: "Innovation utile",
     desc: "La technologie ne vaut que si elle résout un vrai problème. Proxilait n'est pas un gadget — c'est une réponse concrète aux frictions que vivent les acteurs de la filière chaque jour.",
     color: "#854F0B",
@@ -62,7 +63,7 @@ export default function ValeursSection() {
             className="rounded-3xl p-7 border"
             style={{ background: v.colorBg, borderColor: `${v.color}22` }}
           >
-            <span className="text-3xl mb-4 block">{v.icon}</span>
+            <v.icon size={32} strokeWidth={1.5} className="mb-4 block" style={{ color: v.color }} />
             <h3 className="font-serif text-[20px] mb-2" style={{ color: v.color }}>
               {v.title}
             </h3>

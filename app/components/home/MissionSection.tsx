@@ -1,25 +1,26 @@
 "use client";
 
 import { motion } from "motion/react";
+import { Leaf, Handshake, ShieldCheck, Smartphone } from "lucide-react";
 
 const values = [
   {
-    icon: "🌿",
+    icon: Leaf,
     title: "Naturel & sain",
     desc: "Des produits laitiers purs, issus d'un lait frais collecté localement.",
   },
   {
-    icon: "🤝",
+    icon: Handshake,
     title: "Impact local",
     desc: "Nous renforçons les revenus des éleveurs et des acteurs de la filière.",
   },
   {
-    icon: "🛡️",
+    icon: ShieldCheck,
     title: "Confiance",
     desc: "Traçabilité, hygiène et exigence qualité à chaque étape.",
   },
   {
-    icon: "📱",
+    icon: Smartphone,
     title: "Innovation",
     desc: "Le numérique au service d'une filière moderne et connectée.",
   },
@@ -75,8 +76,8 @@ export default function MissionSection() {
               transition={{ duration: 0.2 }}
               className="group bg-white/80 backdrop-blur-md border border-[#7B1C1C]/10 rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all cursor-pointer"
             >
-              <div className="w-12 h-12 rounded-2xl bg-[#F5F0E8] flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
-                {item.icon}
+              <div className="w-12 h-12 rounded-2xl bg-[#F5F0E8] flex items-center justify-center text-[#7B1C1C] mb-4 group-hover:scale-110 transition-transform">
+                <item.icon size={24} strokeWidth={1.75} />
               </div>
               <h3 className="text-lg font-semibold text-[#7B1C1C] mb-2">{item.title}</h3>
               <p className="text-sm text-[#7A5A4A] leading-relaxed">{item.desc}</p>

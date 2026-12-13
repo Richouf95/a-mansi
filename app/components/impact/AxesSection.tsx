@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "motion/react";
+import { TrendingUp, Handshake, Leaf, Smartphone } from "lucide-react";
 
 const axes = [
   {
@@ -9,7 +10,7 @@ const axes = [
     color: "#E87020",
     colorBg: "rgba(232,112,32,0.07)",
     colorBorder: "rgba(232,112,32,0.18)",
-    emoji: "📈",
+    emoji: TrendingUp,
     title: "Créer de la valeur à chaque maillon",
     desc: "A'mansi rémunère les éleveurs au prix juste, réduit les intermédiaires et crée des emplois locaux directs et indirects dans la transformation et la distribution.",
     items: [
@@ -24,7 +25,7 @@ const axes = [
     color: "#7B1C1C",
     colorBg: "rgba(123,28,28,0.06)",
     colorBorder: "rgba(123,28,28,0.15)",
-    emoji: "🤝",
+    emoji: Handshake,
     title: "Renforcer les communautés rurales",
     desc: "En valorisant le lait local, A'mansi améliore les conditions de vie des familles d'éleveurs et garantit aux consommateurs des produits sains, traçables et abordables.",
     items: [
@@ -39,7 +40,7 @@ const axes = [
     color: "#5A8C1A",
     colorBg: "rgba(90,140,26,0.07)",
     colorBorder: "rgba(90,140,26,0.18)",
-    emoji: "🌿",
+    emoji: Leaf,
     title: "Promouvoir une filière durable",
     desc: "Nos pratiques favorisent l'élevage extensif traditionnel, réduisent le gaspillage alimentaire et soutiennent des méthodes de transformation à faible empreinte écologique.",
     items: [
@@ -54,7 +55,7 @@ const axes = [
     color: "#0B1F14",
     colorBg: "rgba(11,31,20,0.05)",
     colorBorder: "rgba(11,31,20,0.12)",
-    emoji: "📱",
+    emoji: Smartphone,
     title: "Digitaliser la filière laitière",
     desc: "Proxilait connecte tous les acteurs sur une seule plateforme. Éleveurs, transformateurs, distributeurs et consommateurs disposent enfin d'outils numériques adaptés à la réalité nigérienne.",
     items: [
@@ -98,7 +99,7 @@ export default function AxesSection() {
                 : { background: "rgba(123,28,28,0.06)", color: "#7B1C1C" }
             }
           >
-            <span>{a.emoji}</span>
+            <a.emoji size={16} strokeWidth={2} />
             {a.tag}
           </button>
         ))}
@@ -117,7 +118,7 @@ export default function AxesSection() {
             style={{ background: a.colorBg, borderColor: a.colorBorder }}
           >
             <div>
-              <div className="text-4xl mb-4">{a.emoji}</div>
+              <a.emoji size={40} strokeWidth={1.5} className="mb-4" style={{ color: a.color }} />
               <h3 className="font-serif text-[26px] text-[#2C1A0E] mb-3 leading-snug">{a.title}</h3>
               <p className="text-[15px] text-[#5a3a2a] leading-relaxed">{a.desc}</p>
             </div>

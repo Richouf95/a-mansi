@@ -1,3 +1,5 @@
+import type { IconName } from "@/app/lib/icons";
+
 export type NutritionalValues = {
   pour: string;
   calories?: string;
@@ -29,11 +31,11 @@ export type Product = {
   forme_emballage: string;
   mode_utilisation: string;
   image?: string;
-  emoji?: string;
+  emoji?: IconName;
   bg: string;
   badge?: string;
   badgeBg?: string;
-  highlights: { icon: string; label: string }[];
+  highlights: { icon: IconName; label: string }[];
 };
 
 export const allProducts: Product[] = [
@@ -65,10 +67,10 @@ export const allProducts: Product[] = [
     badge: "Phare",
     badgeBg: "#E87020",
     highlights: [
-      { icon: "🦠", label: "Riche en probiotiques" },
-      { icon: "🥛", label: "Lait entier local" },
-      { icon: "🌿", label: "Sans additifs" },
-      { icon: "💚", label: "Bon pour la digestion" },
+      { icon: "Microscope", label: "Riche en probiotiques" },
+      { icon: "Milk", label: "Lait entier local" },
+      { icon: "Leaf", label: "Sans additifs" },
+      { icon: "Heart", label: "Bon pour la digestion" },
     ],
   },
   {
@@ -96,10 +98,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/yaourt-sucre.png",
     bg: "#F5FCFF",
     highlights: [
-      { icon: "🥛", label: "Lait entier local" },
-      { icon: "🍯", label: "Légèrement sucré" },
-      { icon: "🦠", label: "Ferments lactiques" },
-      { icon: "🍓", label: "Idéal avec des fruits" },
+      { icon: "Milk", label: "Lait entier local" },
+      { icon: "Candy", label: "Légèrement sucré" },
+      { icon: "Microscope", label: "Ferments lactiques" },
+      { icon: "Cherry", label: "Idéal avec des fruits" },
     ],
   },
   {
@@ -128,10 +130,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/yaourt-nature.png",
     bg: "#FFF8F0",
     highlights: [
-      { icon: "🌾", label: "Semoule de mil" },
-      { icon: "🥛", label: "Lait local" },
-      { icon: "💪", label: "Vitamines A, B, D" },
-      { icon: "🏺", label: "Recette traditionnelle" },
+      { icon: "Wheat", label: "Semoule de mil" },
+      { icon: "Milk", label: "Lait local" },
+      { icon: "Dumbbell", label: "Vitamines A, B, D" },
+      { icon: "Amphora", label: "Recette traditionnelle" },
     ],
   },
   {
@@ -157,10 +159,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/lait-frais-entier-pasterise-wa-gani.png",
     bg: "#F0F8FF",
     highlights: [
-      { icon: "✅", label: "Pasteurisé" },
-      { icon: "🥛", label: "100% lait local" },
-      { icon: "🌿", label: "Sans additifs" },
-      { icon: "💧", label: "100% naturel" },
+      { icon: "CheckCircle2", label: "Pasteurisé" },
+      { icon: "Milk", label: "100% lait local" },
+      { icon: "Leaf", label: "Sans additifs" },
+      { icon: "Droplet", label: "100% naturel" },
     ],
   },
   {
@@ -188,10 +190,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/kindirmou-lait-caille.png",
     bg: "#FFF5F5",
     highlights: [
-      { icon: "🫙", label: "Pot circulaire" },
-      { icon: "🦠", label: "Lait fermenté naturellement" },
-      { icon: "🏺", label: "Recette traditionnelle" },
-      { icon: "💚", label: "Riche en probiotiques" },
+      { icon: "Package", label: "Pot circulaire" },
+      { icon: "Microscope", label: "Lait fermenté naturellement" },
+      { icon: "Amphora", label: "Recette traditionnelle" },
+      { icon: "Heart", label: "Riche en probiotiques" },
     ],
   },
 
@@ -221,10 +223,10 @@ export const allProducts: Product[] = [
     badge: "Phare",
     badgeBg: "#E87020",
     highlights: [
-      { icon: "⭐", label: "Produit phare" },
-      { icon: "💪", label: "Riche en protéines" },
-      { icon: "🦴", label: "Riche en calcium" },
-      { icon: "🧀", label: "Recette ancestrale" },
+      { icon: "Star", label: "Produit phare" },
+      { icon: "Dumbbell", label: "Riche en protéines" },
+      { icon: "Bone", label: "Riche en calcium" },
+      { icon: "Blocks", label: "Recette ancestrale" },
     ],
   },
   {
@@ -252,10 +254,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/tchoukou-fin.png",
     bg: "#FFFDF0",
     highlights: [
-      { icon: "🍯", label: "Légèrement sucré" },
-      { icon: "🍵", label: "Exquis avec le thé" },
-      { icon: "💪", label: "Riche en protéines" },
-      { icon: "🦴", label: "Riche en calcium" },
+      { icon: "Candy", label: "Légèrement sucré" },
+      { icon: "Coffee", label: "Exquis avec le thé" },
+      { icon: "Dumbbell", label: "Riche en protéines" },
+      { icon: "Bone", label: "Riche en calcium" },
     ],
   },
   {
@@ -281,10 +283,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/tchoukou-epais.png",
     bg: "#FFF5E6",
     highlights: [
-      { icon: "💪", label: "Très riche en protéines" },
-      { icon: "🦴", label: "Très riche en calcium" },
-      { icon: "🍲", label: "Idéal en cuisine" },
-      { icon: "🏺", label: "Méthode traditionnelle" },
+      { icon: "Dumbbell", label: "Très riche en protéines" },
+      { icon: "Bone", label: "Très riche en calcium" },
+      { icon: "Soup", label: "Idéal en cuisine" },
+      { icon: "Amphora", label: "Méthode traditionnelle" },
     ],
   },
 
@@ -314,10 +316,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/fromage-frais-pasterise-nature.png",
     bg: "#F0F8FF",
     highlights: [
-      { icon: "🧀", label: "Texture crémeuse" },
-      { icon: "🥛", label: "Lait local" },
-      { icon: "🌿", label: "Sans additifs" },
-      { icon: "🥗", label: "Polyvalent" },
+      { icon: "Blocks", label: "Texture crémeuse" },
+      { icon: "Milk", label: "Lait local" },
+      { icon: "Leaf", label: "Sans additifs" },
+      { icon: "Salad", label: "Polyvalent" },
     ],
   },
   {
@@ -345,10 +347,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/fromage-frais-pasterise-nature.png",
     bg: "#FFFDF0",
     highlights: [
-      { icon: "🍯", label: "Légèrement sucré" },
-      { icon: "🧀", label: "Texture crémeuse" },
-      { icon: "🍑", label: "Idéal en dessert" },
-      { icon: "🥛", label: "Lait local" },
+      { icon: "Candy", label: "Légèrement sucré" },
+      { icon: "Blocks", label: "Texture crémeuse" },
+      { icon: "IceCreamCone", label: "Idéal en dessert" },
+      { icon: "Milk", label: "Lait local" },
     ],
   },
   {
@@ -376,10 +378,10 @@ export const allProducts: Product[] = [
     image: "/images/products/clean/fromage-frais-pasterise-sale.png",
     bg: "#F5FCFF",
     highlights: [
-      { icon: "🧂", label: "Saveur salée" },
-      { icon: "🧀", label: "Texture crémeuse" },
-      { icon: "🥗", label: "Idéal en cuisine" },
-      { icon: "🦴", label: "Riche en calcium" },
+      { icon: "Gem", label: "Saveur salée" },
+      { icon: "Blocks", label: "Texture crémeuse" },
+      { icon: "Salad", label: "Idéal en cuisine" },
+      { icon: "Bone", label: "Riche en calcium" },
     ],
   },
   {
@@ -408,10 +410,10 @@ export const allProducts: Product[] = [
     badge: "Nouveau",
     badgeBg: "#5A8C1A",
     highlights: [
-      { icon: "🌿", label: "Herbes fraîches & Ail" },
-      { icon: "🌱", label: "Enrichi au Moringa" },
-      { icon: "✨", label: "Saveur unique" },
-      { icon: "💪", label: "Riche en protéines" },
+      { icon: "Leaf", label: "Herbes fraîches & Ail" },
+      { icon: "Sprout", label: "Enrichi au Moringa" },
+      { icon: "Sparkles", label: "Saveur unique" },
+      { icon: "Dumbbell", label: "Riche en protéines" },
     ],
   },
   {
@@ -434,10 +436,10 @@ export const allProducts: Product[] = [
     badge: "Nouveau",
     badgeBg: "#5A8C1A",
     highlights: [
-      { icon: "🎨", label: "Colorant naturel sorgho" },
-      { icon: "🌿", label: "100% naturel" },
-      { icon: "🧀", label: "Texture crémeuse" },
-      { icon: "🥛", label: "Lait local" },
+      { icon: "Palette", label: "Colorant naturel sorgho" },
+      { icon: "Leaf", label: "100% naturel" },
+      { icon: "Blocks", label: "Texture crémeuse" },
+      { icon: "Milk", label: "Lait local" },
     ],
   },
 
@@ -463,13 +465,13 @@ export const allProducts: Product[] = [
     forme_emballage: "Boite",
     mode_utilisation:
       "Le beurre brut s'utilise en cuisson, en pâtisserie, en cosmétique, ou pour frire et sauter les aliments.",
-    emoji: "🧈",
+    emoji: "Droplet",
     bg: "#FFFDF0",
     highlights: [
-      { icon: "🧈", label: "Beurre brut" },
-      { icon: "🍳", label: "Cuisson & pâtisserie" },
-      { icon: "💄", label: "Usage cosmétique" },
-      { icon: "🥛", label: "Lait de vache local" },
+      { icon: "Droplet", label: "Beurre brut" },
+      { icon: "ChefHat", label: "Cuisson & pâtisserie" },
+      { icon: "Sparkles", label: "Usage cosmétique" },
+      { icon: "Milk", label: "Lait de vache local" },
     ],
   },
   {
@@ -498,10 +500,10 @@ export const allProducts: Product[] = [
     badge: "Phare",
     badgeBg: "#E87020",
     highlights: [
-      { icon: "✨", label: "L'or liquide" },
-      { icon: "🔥", label: "Haute température" },
-      { icon: "🍲", label: "Sauces africaines" },
-      { icon: "🏺", label: "Méthode traditionnelle" },
+      { icon: "Sparkles", label: "L'or liquide" },
+      { icon: "Flame", label: "Haute température" },
+      { icon: "Soup", label: "Sauces africaines" },
+      { icon: "Amphora", label: "Méthode traditionnelle" },
     ],
   },
 ];

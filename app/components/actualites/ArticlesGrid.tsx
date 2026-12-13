@@ -3,7 +3,7 @@
 import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
-import { Calendar, Clock } from "lucide-react";
+import { Calendar, Clock, Newspaper } from "lucide-react";
 import type { Article } from "@/app/actualites/data";
 
 export default function ArticlesGrid({ articles }: { articles: Article[] }) {
@@ -35,8 +35,8 @@ export default function ArticlesGrid({ articles }: { articles: Article[] }) {
                       className="object-cover group-hover:scale-105 transition-transform duration-600"
                     />
                   ) : (
-                    <div className="w-full h-full bg-[#F5F0E8] flex items-center justify-center text-5xl">
-                      📰
+                    <div className="w-full h-full bg-[#F5F0E8] flex items-center justify-center text-[#7B1C1C]/40">
+                      <Newspaper size={48} strokeWidth={1.25} />
                     </div>
                   )}
                   <div className="absolute inset-0 bg-linear-to-r from-black/20 to-transparent" />
@@ -106,8 +106,8 @@ export default function ArticlesGrid({ articles }: { articles: Article[] }) {
                           className="object-cover group-hover:scale-110 transition-transform duration-500"
                         />
                       ) : (
-                        <div className="w-full h-full flex items-center justify-center text-2xl">
-                          📰
+                        <div className="w-full h-full flex items-center justify-center text-[#7B1C1C]/40">
+                          <Newspaper size={24} strokeWidth={1.25} />
                         </div>
                       )}
                     </div>

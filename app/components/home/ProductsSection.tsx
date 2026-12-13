@@ -5,6 +5,7 @@ import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import { allProducts } from "@/app/produits/data";
+import { icons } from "@/app/lib/icons";
 
 const phares = allProducts.filter((p) => p.badge === "Phare");
 const products = phares.length >= 3 ? phares.slice(0, 3) : allProducts.slice(0, 3);
@@ -57,7 +58,9 @@ export default function ProductsSection() {
       <div className="flex flex-col lg:flex-row items-center justify-center gap-20">
         {/* Stack de cartes */}
         <div className="relative w-70 h-100 lg:w-[320px] lg:h-115 shrink-0 mx-auto lg:mx-0">
-          {products.map((p, i) => (
+          {products.map((p, i) => {
+            const EmojiIcon = p.emoji ? icons[p.emoji] : null;
+            return (
             <motion.div
               key={i}
               onClick={() => setIndex(i)}
@@ -78,7 +81,9 @@ export default function ProductsSection() {
                       className="object-cover"
                     />
                   ) : (
-                    <span className="text-[80px] leading-none">{p.emoji}</span>
+                    EmojiIcon && (
+                      <EmojiIcon size={80} strokeWidth={1.25} className="text-[#7B1C1C]/70" />
+                    )
                   )}
                   {p.badge && (
                     <span
@@ -95,7 +100,8 @@ export default function ProductsSection() {
                 </div>
               </div>
             </motion.div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Description desktop */}

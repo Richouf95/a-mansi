@@ -1,3 +1,5 @@
+import type { IconName } from "@/app/lib/icons";
+
 export type Article = {
   slug: string;
   tag: string;
@@ -12,7 +14,7 @@ export type Article = {
     lead: string;
     sections: { subtitle?: string; content: string }[];
     quote?: { text: string; author: string };
-    keyFacts: { icon: string; label: string; value: string }[];
+    keyFacts: { icon: IconName; label: string; value: string }[];
   };
 };
 
@@ -52,9 +54,9 @@ export const articles: Article[] = [
         author: "Équipe A'mansi, GITEX Africa 2025",
       },
       keyFacts: [
-        { icon: "🌍", label: "Lieu", value: "Marrakech, Maroc" },
-        { icon: "📅", label: "Date", value: "3 – 5 mars 2025" },
-        { icon: "🤝", label: "Contacts établis", value: "12+ partenaires" },
+        { icon: "Globe2", label: "Lieu", value: "Marrakech, Maroc" },
+        { icon: "Calendar", label: "Date", value: "3 – 5 mars 2025" },
+        { icon: "Handshake", label: "Contacts établis", value: "12+ partenaires" },
       ],
     },
   },
@@ -93,9 +95,9 @@ export const articles: Article[] = [
         author: "Équipe A'mansi",
       },
       keyFacts: [
-        { icon: "🎓", label: "Femmes formées", value: "3" },
-        { icon: "📅", label: "Durée", value: "90 jours de formation" },
-        { icon: "📍", label: "Lieu", value: "Complexe Ali Bandiaré, Niamey" },
+        { icon: "GraduationCap", label: "Femmes formées", value: "3" },
+        { icon: "Calendar", label: "Durée", value: "90 jours de formation" },
+        { icon: "MapPin", label: "Lieu", value: "Complexe Ali Bandiaré, Niamey" },
       ],
     },
   },
@@ -130,9 +132,9 @@ export const articles: Article[] = [
         },
       ],
       keyFacts: [
-        { icon: "🗓️", label: "Date", value: "21 septembre 2026" },
-        { icon: "📍", label: "Lieu", value: "Niamey" },
-        { icon: "🤝", label: "Partenaires", value: "A'mansi, RBM, ANSI, CIPMEN, DDC" },
+        { icon: "CalendarDays", label: "Date", value: "21 septembre 2026" },
+        { icon: "MapPin", label: "Lieu", value: "Niamey" },
+        { icon: "Handshake", label: "Partenaires", value: "A'mansi, RBM, ANSI, CIPMEN, DDC" },
       ],
     },
   },
@@ -167,9 +169,9 @@ export const articles: Article[] = [
         },
       ],
       keyFacts: [
-        { icon: "📅", label: "Dates", value: "13 – 14 octobre 2026" },
-        { icon: "📍", label: "Lieu", value: "Grand Hôtel, Niamey" },
-        { icon: "🏛️", label: "Organisation", value: "Interprofession Lait du Niger (IP-Lait)" },
+        { icon: "Calendar", label: "Dates", value: "13 – 14 octobre 2026" },
+        { icon: "MapPin", label: "Lieu", value: "Grand Hôtel, Niamey" },
+        { icon: "Landmark", label: "Organisation", value: "Interprofession Lait du Niger (IP-Lait)" },
       ],
     },
   },

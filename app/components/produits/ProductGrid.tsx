@@ -4,8 +4,10 @@ import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "@/app/produits/data";
+import { icons } from "@/app/lib/icons";
 
 function ProductCard({ prod, i }: { prod: Product; i: number }) {
+  const EmojiIcon = prod.emoji ? icons[prod.emoji] : null;
   return (
     <Link href={`/produits/${prod.slug}`} className="block">
       <motion.div
@@ -27,9 +29,13 @@ function ProductCard({ prod, i }: { prod: Product; i: number }) {
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center">
-              <span className="text-[64px] group-hover:scale-110 transition-transform duration-300">
-                {prod.emoji}
-              </span>
+              {EmojiIcon && (
+                <EmojiIcon
+                  size={64}
+                  strokeWidth={1.25}
+                  className="text-[#7B1C1C]/70 group-hover:scale-110 transition-transform duration-300"
+                />
+              )}
             </div>
           )}
           <div className="absolute inset-x-0 bottom-0 h-14 bg-linear-to-t from-black/15 to-transparent" />

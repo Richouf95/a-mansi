@@ -5,8 +5,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import type { Product } from "@/app/produits/data";
+import { icons } from "@/app/lib/icons";
 
 export default function ProductHero({ prod }: { prod: Product }) {
+  const EmojiIcon = prod.emoji ? icons[prod.emoji] : null;
   return (
     <section
       className="relative pt-14 min-h-[92dvh] flex items-end overflow-hidden"
@@ -42,7 +44,9 @@ export default function ProductHero({ prod }: { prod: Product }) {
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center" style={{ background: prod.bg }}>
-              <span className="text-[130px] drop-shadow-xl leading-none">{prod.emoji}</span>
+              {EmojiIcon && (
+                <EmojiIcon size={130} strokeWidth={1} className="text-[#7B1C1C]/60 drop-shadow-xl" />
+              )}
             </div>
           )}
         </motion.div>

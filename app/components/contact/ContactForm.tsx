@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "motion/react";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, CheckCircle2 } from "lucide-react";
 
 const roles = [
   { value: "eleveur", label: "Éleveur" },
@@ -99,8 +99,8 @@ export default function ContactForm() {
               transition={{ duration: 0.4 }}
               className="flex flex-col items-center justify-center text-center py-16 gap-5"
             >
-              <div className="w-16 h-16 rounded-full bg-[#5A8C1A]/10 flex items-center justify-center text-3xl">
-                ✅
+              <div className="w-16 h-16 rounded-full bg-[#5A8C1A]/10 flex items-center justify-center text-[#5A8C1A]">
+                <CheckCircle2 size={32} strokeWidth={1.5} />
               </div>
               <h3 className="font-serif text-[26px] text-[#7B1C1C]">Message envoyé !</h3>
               <p className="text-[15px] text-[#7a5a4a] leading-relaxed max-w-sm">

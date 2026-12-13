@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import type { Product } from "@/app/produits/data";
+import { icons } from "@/app/lib/icons";
 
 export default function ProductHighlights({ highlights }: { highlights: Product["highlights"] }) {
   return (
@@ -23,19 +24,22 @@ export default function ProductHighlights({ highlights }: { highlights: Product[
         </div>
 
         <div className="flex-1 grid grid-cols-2 md:grid-cols-4 md:divide-x md:divide-[#7B1C1C]/8">
-          {highlights.map((h, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 12 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: i * 0.07 }}
-              className="flex flex-col gap-3 m-1 px-6 py-4 md:py-0 border-b border-[#7B1C1C]/8 md:border-b-0 md:last:border-b-0"
-            >
-              <span className="text-2xl">{h.icon}</span>
-              <span className="font-serif text-[15px] text-[#7B1C1C] leading-snug">{h.label}</span>
-            </motion.div>
-          ))}
+          {highlights.map((h, i) => {
+            const Icon = icons[h.icon];
+            return (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 12 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: i * 0.07 }}
+                className="flex flex-col gap-3 m-1 px-6 py-4 md:py-0 border-b border-[#7B1C1C]/8 md:border-b-0 md:last:border-b-0"
+              >
+                <Icon size={28} strokeWidth={1.5} className="text-[#7B1C1C]" />
+                <span className="font-serif text-[15px] text-[#7B1C1C] leading-snug">{h.label}</span>
+              </motion.div>
+            );
+          })}
         </div>
       </motion.div>
     </section>

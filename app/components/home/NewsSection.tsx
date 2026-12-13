@@ -3,6 +3,7 @@
 import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
+import { Newspaper } from "lucide-react";
 import { articles } from "@/app/actualites/data";
 
 export default function NewsSection() {
@@ -54,8 +55,8 @@ export default function NewsSection() {
                       className="object-cover"
                     />
                   ) : (
-                    <div className="w-full h-full bg-[#F5F0E8] flex items-center justify-center text-5xl">
-                      📰
+                    <div className="w-full h-full bg-[#F5F0E8] flex items-center justify-center text-[#7B1C1C]/40">
+                      <Newspaper size={48} strokeWidth={1.25} />
                     </div>
                   )}
                   <div className="absolute inset-0 bg-[#7B1C1C]/40" />
