@@ -16,7 +16,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-black/55" />
 
       <div className="relative z-10 px-5 lg:px-10 pb-12 w-full lg:max-w-200 text-white">
-        <span className="inline-block bg-white/20 rounded-full px-3 py-1 text-[10px] sm:text-xs uppercase mb-4">
+        <span className="inline-block bg-white/20 rounded-full px-3 py-1 text-[11px] sm:text-xs uppercase mb-4">
           Laiterie Fromagerie
         </span>
 
@@ -36,13 +36,13 @@ export default function HeroSection() {
         <div className="flex gap-3 flex-wrap sm:flex-nowrap">
           <Link
             href="/produits"
-            className="w-full md:w-1/2 bg-white/75 text-black rounded-lg px-6 py-3 text-[13px] text-center transition-all duration-200 hover:bg-white active:scale-95"
+            className="w-full md:w-1/2 bg-white/75 text-black rounded-lg px-6 py-3 text-[15px] text-center transition-all duration-200 hover:bg-white active:scale-95"
           >
             Découvrir nos produits
           </Link>
           <Link
             href="/proxilait"
-            className="w-full md:w-1/2 bg-[#7B1C1C]/75 text-white rounded-lg px-6 py-3 text-[13px] text-center transition-all duration-200 hover:bg-[#7B1C1C] active:scale-95"
+            className="w-full md:w-1/2 bg-[#7B1C1C]/75 text-white rounded-lg px-6 py-3 text-[15px] text-center transition-all duration-200 hover:bg-[#7B1C1C] active:scale-95"
           >
             Découvrir Proxilait
           </Link>
@@ -63,7 +63,7 @@ export default function HeroSection() {
                 <Image src="/images/appstore.png" alt="App Store" fill sizes="24px" />
               </div>
               <div className="flex flex-col leading-none">
-                <span className="text-[9px] text-white/60">Download on</span>
+                <span className="text-[11px] text-white/60">Download on</span>
                 <span className="text-xs text-white font-medium">App Store</span>
               </div>
             </a>
@@ -77,7 +77,7 @@ export default function HeroSection() {
                 <Image src="/images/play-store.png" alt="Google Play" fill sizes="24px" className="object-contain" />
               </div>
               <div className="flex flex-col leading-none">
-                <span className="text-[9px] text-white/60">Get it on</span>
+                <span className="text-[11px] text-white/60">Get it on</span>
                 <span className="text-xs text-white font-medium">Google Play</span>
               </div>
             </a>
@@ -110,7 +110,7 @@ export default function HeroSection() {
         ].map((s) => (
           <div key={s.label} className="bg-white/20 backdrop-blur-md border border-white/30 rounded-full px-3 py-1 text-center">
             <span className="text-yellow-300 text-sm font-bold">{s.val}</span>
-            <span className="text-[10px] text-white/90 ml-1">{s.label}</span>
+            <span className="text-[11px] text-white/90 ml-1">{s.label}</span>
           </div>
         ))}
       </div>

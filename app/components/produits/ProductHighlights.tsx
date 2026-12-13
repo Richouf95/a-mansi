@@ -14,7 +14,7 @@ export default function ProductHighlights({ highlights }: { highlights: Product[
         className="flex flex-col md:flex-row md:items-center gap-8 md:gap-0"
       >
         <div className="md:w-56 shrink-0 md:border-r md:border-[#7B1C1C]/10 md:pr-10">
-          <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+          <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
             Pourquoi ce produit
           </div>
           <h2 className="font-serif text-[24px] text-[#7B1C1C] leading-snug">

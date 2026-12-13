@@ -35,7 +35,7 @@ export default function CTABanner({
         transition={{ duration: 0.6 }}
       >
         <h2 className="font-serif text-[28px] text-white mb-2">{title}</h2>
-        <p className="text-[14px] text-white/80">{subtitle}</p>
+        <p className="text-[15px] text-white/80">{subtitle}</p>
       </motion.div>
 
       <motion.div
@@ -50,7 +50,7 @@ export default function CTABanner({
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className={`w-full sm:w-52 rounded-lg px-6 py-3 text-[13px] font-medium cursor-pointer transition-colors ${
+              className={`w-full sm:w-52 rounded-lg px-6 py-3 text-[15px] font-medium cursor-pointer transition-colors ${
                 btn.variant === "primary"
                   ? "bg-white text-[#E87020]"
                   : "bg-transparent border border-white/30 text-white hover:bg-white/10"

@@ -82,7 +82,7 @@ export default function RolesSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Conçu pour toute la filière
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -95,7 +95,7 @@ export default function RolesSection() {
           <button
             key={r.key}
             onClick={() => setActiveRole(i)}
-            className="flex items-center gap-2 px-4 py-2 rounded-full text-[13px] font-medium transition-all duration-200 cursor-pointer"
+            className="flex items-center gap-2 px-4 py-2 rounded-full text-[15px] font-medium transition-all duration-200 cursor-pointer"
             style={
               activeRole === i
                 ? { background: r.color, color: "#fff" }
@@ -125,7 +125,7 @@ export default function RolesSection() {
               <h3 className="font-serif text-[26px] text-[#2C1A0E] mb-3 leading-snug">
                 {r.headline}
               </h3>
-              <p className="text-[14px] text-[#5a3a2a] leading-relaxed mb-6">{r.desc}</p>
+              <p className="text-[15px] text-[#5a3a2a] leading-relaxed mb-6">{r.desc}</p>
             </div>
 
             <div className="flex flex-col gap-3">
@@ -145,7 +145,7 @@ export default function RolesSection() {
                       <path d="M2 6l3 3 5-5" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                   </span>
-                  <span className="text-[14px] text-[#3a2a1a] leading-snug">{f}</span>
+                  <span className="text-[15px] text-[#3a2a1a] leading-snug">{f}</span>
                 </motion.div>
               ))}
             </div>

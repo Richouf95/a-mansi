@@ -18,7 +18,7 @@ export default function HeroSection() {
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 px-8 md:px-12 pb-12 w-full"
       >
-        <span className="inline-flex items-center gap-2 text-[11px] font-medium text-white/60 tracking-[0.15em] uppercase border border-white/15 bg-white/6 px-3.5 py-1.5 rounded-full mb-5">
+        <span className="inline-flex items-center gap-2 text-[13px] font-medium text-white/60 tracking-[0.15em] uppercase border border-white/15 bg-white/6 px-3.5 py-1.5 rounded-full mb-5">
           <span className="w-1.5 h-1.5 rounded-full bg-[#A8E060]" />
           On vous répond sous 24h
         </span>

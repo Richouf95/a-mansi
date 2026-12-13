@@ -35,10 +35,10 @@ export default function AppStoreButtons({ dark = false }: AppStoreButtonsProps) 
           />
         </div>
         <div className="flex flex-col leading-none">
-          <span className={`text-[9px] ${dark ? "text-black/50" : "text-white/50"}`}>
+          <span className={`text-[11px] ${dark ? "text-black/50" : "text-white/50"}`}>
             Download on
           </span>
-          <span className="text-[13px] font-semibold">App Store</span>
+          <span className="text-[15px] font-semibold">App Store</span>
         </div>
       </motion.a>
 
@@ -65,10 +65,10 @@ export default function AppStoreButtons({ dark = false }: AppStoreButtonsProps) 
           />
         </div>
         <div className="flex flex-col leading-none">
-          <span className={`text-[9px] ${dark ? "text-white/50" : "text-black/50"}`}>
+          <span className={`text-[11px] ${dark ? "text-white/50" : "text-black/50"}`}>
             Get it on
           </span>
-          <span className="text-[13px] font-semibold">Google Play</span>
+          <span className="text-[15px] font-semibold">Google Play</span>
         </div>
       </motion.a>
     </div>

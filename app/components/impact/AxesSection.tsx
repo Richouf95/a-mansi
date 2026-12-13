@@ -78,7 +78,7 @@ export default function AxesSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Notre action
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -91,7 +91,7 @@ export default function AxesSection() {
           <button
             key={a.tag}
             onClick={() => setActiveAxe(i)}
-            className="flex items-center gap-2 px-4 py-2 rounded-full text-[13px] font-medium transition-all duration-200 cursor-pointer"
+            className="flex items-center gap-2 px-4 py-2 rounded-full text-[15px] font-medium transition-all duration-200 cursor-pointer"
             style={
               activeAxe === i
                 ? { background: a.color, color: "#fff" }
@@ -119,7 +119,7 @@ export default function AxesSection() {
             <div>
               <div className="text-4xl mb-4">{a.emoji}</div>
               <h3 className="font-serif text-[26px] text-[#2C1A0E] mb-3 leading-snug">{a.title}</h3>
-              <p className="text-[14px] text-[#5a3a2a] leading-relaxed">{a.desc}</p>
+              <p className="text-[15px] text-[#5a3a2a] leading-relaxed">{a.desc}</p>
             </div>
 
             <div className="flex flex-col gap-3">
@@ -139,7 +139,7 @@ export default function AxesSection() {
                       <path d="M2 6l3 3 5-5" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                   </span>
-                  <span className="text-[14px] text-[#3a2a1a] leading-snug">{item}</span>
+                  <span className="text-[15px] text-[#3a2a1a] leading-snug">{item}</span>
                 </motion.div>
               ))}
             </div>

@@ -17,7 +17,7 @@ export default function RelatedArticles({ articles }: { articles: Article[] }) {
         transition={{ duration: 0.6 }}
         className="mb-8"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Continuer à lire
         </div>
         <h2 className="font-serif text-[26px] text-[#7B1C1C]">Autres actualités</h2>
@@ -49,17 +49,17 @@ export default function RelatedArticles({ articles }: { articles: Article[] }) {
                 </div>
                 <div className="flex-1 min-w-0">
                   <span
-                    className="inline-block text-[10px] font-semibold px-2.5 py-0.5 rounded-full mb-1.5"
+                    className="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full mb-1.5"
                     style={{ background: a.tagBg, color: a.tagColor }}
                   >
                     {a.tag}
                   </span>
-                  <h3 className="font-serif text-[14px] leading-snug text-[#2C1A0E] mb-1.5 line-clamp-2">
+                  <h3 className="font-serif text-[15px] leading-snug text-[#2C1A0E] mb-1.5 line-clamp-2">
                     {a.title}
                   </h3>
-                  <span className="text-[11px] text-[#9a7a6a]">{a.date} · {a.readTime}</span>
+                  <span className="text-[13px] text-[#9a7a6a]">{a.date} · {a.readTime}</span>
                 </div>
-                <div className="shrink-0 w-8 h-8 rounded-full border border-[#E8E0D8] flex items-center justify-center text-[#7B1C1C] group-hover:bg-[#7B1C1C] group-hover:border-[#7B1C1C] group-hover:text-white transition-all duration-200 text-[13px]">
+                <div className="shrink-0 w-8 h-8 rounded-full border border-[#E8E0D8] flex items-center justify-center text-[#7B1C1C] group-hover:bg-[#7B1C1C] group-hover:border-[#7B1C1C] group-hover:text-white transition-all duration-200 text-[15px]">
                   →
                 </div>
               </div>

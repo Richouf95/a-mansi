@@ -18,7 +18,7 @@ export default function HeroSection() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="order-2 lg:order-1"
         >
-          <span className="inline-flex items-center gap-2 text-[11px] font-medium text-[#A8E060] tracking-[0.15em] uppercase border border-[#5A8C1A]/40 bg-[#5A8C1A]/10 px-3.5 py-1.5 rounded-full mb-6">
+          <span className="inline-flex items-center gap-2 text-[13px] font-medium text-[#A8E060] tracking-[0.15em] uppercase border border-[#5A8C1A]/40 bg-[#5A8C1A]/10 px-3.5 py-1.5 rounded-full mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-[#A8E060] animate-pulse" />
             Application mobile
           </span>
@@ -42,7 +42,7 @@ export default function HeroSection() {
             ].map((s) => (
               <div key={s.label}>
                 <div className="text-[#FAD060] text-[22px] font-bold leading-none">{s.val}</div>
-                <div className="text-[11px] text-white/40 mt-1">{s.label}</div>
+                <div className="text-[13px] text-white/40 mt-1">{s.label}</div>
               </div>
             ))}
           </div>

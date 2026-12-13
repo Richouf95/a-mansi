@@ -29,13 +29,13 @@ export default function Error({
         <div className="flex gap-3 justify-center flex-wrap">
           <button
             onClick={reset}
-            className="bg-[#7B1C1C] text-white rounded-xl px-6 py-3 text-[13px] font-medium hover:bg-[#6a1717] transition-colors cursor-pointer"
+            className="bg-[#7B1C1C] text-white rounded-xl px-6 py-3 text-[15px] font-medium hover:bg-[#6a1717] transition-colors cursor-pointer"
           >
             Réessayer
           </button>
           <Link
             href="/"
-            className="bg-transparent text-[#7B1C1C] border border-[#7B1C1C]/30 rounded-xl px-6 py-3 text-[13px] font-medium hover:bg-[#7B1C1C]/5 transition-colors"
+            className="bg-transparent text-[#7B1C1C] border border-[#7B1C1C]/30 rounded-xl px-6 py-3 text-[15px] font-medium hover:bg-[#7B1C1C]/5 transition-colors"
           >
             Retour à l'accueil
           </Link>

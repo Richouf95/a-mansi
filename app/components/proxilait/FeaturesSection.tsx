@@ -45,7 +45,7 @@ export default function FeaturesSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Ce que Proxilait offre
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -68,7 +68,7 @@ export default function FeaturesSection() {
             </div>
             <div className="flex-1 min-w-0">
               <h3 className="font-serif text-[18px] text-[#7B1C1C] mb-1">{f.title}</h3>
-              <p className="text-[13px] text-[#7a5a4a] leading-relaxed">{f.desc}</p>
+              <p className="text-[15px] text-[#7a5a4a] leading-relaxed">{f.desc}</p>
             </div>
             <span className="text-[36px] font-bold text-[#7B1C1C]/6 shrink-0 hidden sm:block select-none leading-none">
               {String(i + 1).padStart(2, "0")}

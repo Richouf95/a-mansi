@@ -23,7 +23,7 @@ export default function RelatedProducts({
         transition={{ duration: 0.6 }}
         className="mb-8"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           {category}
         </div>
         <h2 className="font-serif text-[26px] text-[#7B1C1C]">Dans la même gamme</h2>
@@ -58,7 +58,7 @@ export default function RelatedProducts({
                   )}
                   {r.badge && (
                     <span
-                      className="absolute top-3 left-3 text-white text-[10px] font-medium rounded-full px-3 py-1 z-10"
+                      className="absolute top-3 left-3 text-white text-[11px] font-medium rounded-full px-3 py-1 z-10"
                       style={{ background: r.badgeBg }}
                     >
                       {r.badge}
@@ -70,7 +70,7 @@ export default function RelatedProducts({
                     <div className="font-serif text-[16px] text-[#7B1C1C] font-semibold">{r.denomination}</div>
                     <div className="flex items-center gap-1.5 mt-1">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#5A8C1A]" />
-                      <span className="text-[11px] text-[#5A8C1A] font-medium">{r.quantite.join(", ")}</span>
+                      <span className="text-[13px] text-[#5A8C1A] font-medium">{r.quantite.join(", ")}</span>
                     </div>
                   </div>
                   <div className="w-8 h-8 rounded-full bg-[#F5F0E8] flex items-center justify-center text-[#7B1C1C] group-hover:bg-[#7B1C1C] group-hover:text-white transition-colors duration-200 shrink-0">

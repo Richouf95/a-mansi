@@ -56,19 +56,19 @@ export default function ProductHero({ prod }: { prod: Product }) {
         >
           <Link
             href="/produits"
-            className="flex items-center gap-2 text-[12px] text-[#7B1C1C]/50 hover:text-[#7B1C1C] transition-colors w-fit"
+            className="flex items-center gap-2 text-[13px] text-[#7B1C1C]/50 hover:text-[#7B1C1C] transition-colors w-fit"
           >
             <ArrowLeft size={14} />
             Nos produits
           </Link>
 
           <div className="flex items-center gap-2 flex-wrap">
-            <span className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase border border-[#5A8C1A]/30 bg-[#5A8C1A]/8 px-3 py-1 rounded-full">
+            <span className="text-[13px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase border border-[#5A8C1A]/30 bg-[#5A8C1A]/8 px-3 py-1 rounded-full">
               {prod.categorie}
             </span>
             {prod.badge && (
               <span
-                className="text-white text-[10px] font-medium rounded-full px-3 py-1 tracking-wide"
+                className="text-white text-[11px] font-medium rounded-full px-3 py-1 tracking-wide"
                 style={{ background: prod.badgeBg }}
               >
                 {prod.badge}
@@ -85,21 +85,21 @@ export default function ProductHero({ prod }: { prod: Product }) {
 
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#5A8C1A] shrink-0" />
-            <span className="text-[13px] text-[#5A8C1A] font-medium tracking-wide">{prod.quantite.join(", ")}</span>
+            <span className="text-[15px] text-[#5A8C1A] font-medium tracking-wide">{prod.quantite.join(", ")}</span>
           </div>
 
           <div className="flex gap-3 flex-wrap">
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="w-full md:w-52 bg-[#7B1C1C] text-white rounded-xl px-6 py-3 text-[13px] font-medium cursor-pointer hover:bg-[#6a1717] transition-colors"
+              className="w-full md:w-52 bg-[#7B1C1C] text-white rounded-xl px-6 py-3 text-[15px] font-medium cursor-pointer hover:bg-[#6a1717] transition-colors"
             >
               Commander
             </motion.button>
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="w-full md:w-52 bg-transparent text-[#7B1C1C] border border-[#7B1C1C]/30 rounded-xl px-6 py-3 text-[13px] font-medium cursor-pointer hover:bg-[#7B1C1C]/5 transition-colors"
+              className="w-full md:w-52 bg-transparent text-[#7B1C1C] border border-[#7B1C1C]/30 rounded-xl px-6 py-3 text-[15px] font-medium cursor-pointer hover:bg-[#7B1C1C]/5 transition-colors"
             >
               Trouver un point de vente
             </motion.button>

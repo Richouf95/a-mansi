@@ -75,13 +75,13 @@ export default function ValueChainSection() {
         transition={{ duration: 0.6 }}
         className="mb-9 text-center max-w-2xl mx-auto"
       >
-        <div className="text-[10px] font-medium text-white/50 tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-white/50 tracking-[0.12em] uppercase mb-2">
           De la source à la table
         </div>
         <h2 className="font-serif text-[28px] text-white mb-1.5">
           Une chaîne de valeur intégrée
         </h2>
-        <p className="text-[13px] text-white/65">
+        <p className="text-[15px] text-white/65">
           Chaque maillon est suivi, valorisé et connecté grâce à Proxilait
         </p>
       </motion.div>
@@ -115,19 +115,19 @@ export default function ValueChainSection() {
                     >
                       {s.emoji}
                     </div>
-                    <span className="text-[10px] text-white/30 font-medium">
+                    <span className="text-[11px] text-white/30 font-medium">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                   </div>
                   <div className="text-[15px] font-medium text-white">{s.name}</div>
-                  <div className="text-[11px] text-white/55 mt-1">{s.sub}</div>
+                  <div className="text-[13px] text-white/55 mt-1">{s.sub}</div>
                   <span
-                    className="inline-block mt-3 text-[10px] px-2 py-0.5 rounded-full"
+                    className="inline-block mt-3 text-[11px] px-2 py-0.5 rounded-full"
                     style={{ background: s.badgeBg, color: s.badgeColor }}
                   >
                     {s.badge}
                   </span>
-                  <p className="text-[11px] text-white/50 mt-3 leading-relaxed">{s.detail}</p>
+                  <p className="text-[13px] text-white/50 mt-3 leading-relaxed">{s.detail}</p>
                 </div>
               </motion.div>
             );

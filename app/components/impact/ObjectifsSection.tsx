@@ -35,13 +35,13 @@ export default function ObjectifsSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Nos ambitions
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
           Objectifs 2025 — 2026
         </h2>
-        <p className="text-[14px] text-[#7a5a4a] mt-3 max-w-xl leading-relaxed">
+        <p className="text-[15px] text-[#7a5a4a] mt-3 max-w-xl leading-relaxed">
           Chaque objectif est suivi et mesuré. Ces indicateurs nous permettent de rester alignés avec notre mission et de rendre compte à nos partenaires.
         </p>
       </motion.div>
@@ -58,7 +58,7 @@ export default function ObjectifsSection() {
           >
             <div className="flex items-center gap-3 mb-7">
               <span
-                className="text-[11px] font-semibold tracking-widest px-3 py-1 rounded-full text-white"
+                className="text-[13px] font-semibold tracking-widest px-3 py-1 rounded-full text-white"
                 style={{ background: obj.color }}
               >
                 {obj.horizon}
@@ -76,8 +76,8 @@ export default function ObjectifsSection() {
                   transition={{ duration: 0.4, delay: j * 0.08 }}
                 >
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-[13px] text-[#3a2a1a] font-medium">{g.label}</span>
-                    <span className="text-[12px] font-semibold" style={{ color: obj.color }}>
+                    <span className="text-[15px] text-[#3a2a1a] font-medium">{g.label}</span>
+                    <span className="text-[13px] font-semibold" style={{ color: obj.color }}>
                       {g.progress}%
                     </span>
                   </div>

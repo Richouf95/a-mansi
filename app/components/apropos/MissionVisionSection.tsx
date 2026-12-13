@@ -12,7 +12,7 @@ export default function MissionVisionSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Notre boussole
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -28,7 +28,7 @@ export default function MissionVisionSection() {
           transition={{ duration: 0.5 }}
           className="bg-[#7B1C1C] rounded-3xl p-8 md:p-10"
         >
-          <div className="text-[11px] font-semibold text-white/50 tracking-[0.15em] uppercase mb-4">
+          <div className="text-[13px] font-semibold text-white/50 tracking-[0.15em] uppercase mb-4">
             Mission
           </div>
           <p className="font-serif text-[22px] text-white leading-[1.5]">
@@ -43,7 +43,7 @@ export default function MissionVisionSection() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="bg-[#0B1F14] rounded-3xl p-8 md:p-10"
         >
-          <div className="text-[11px] font-semibold text-white/50 tracking-[0.15em] uppercase mb-4">
+          <div className="text-[13px] font-semibold text-white/50 tracking-[0.15em] uppercase mb-4">
             Vision
           </div>
           <p className="font-serif text-[22px] text-white leading-[1.5]">

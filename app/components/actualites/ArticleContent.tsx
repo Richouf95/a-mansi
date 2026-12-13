@@ -92,7 +92,7 @@ export default function ArticleContent({ article }: { article: Article }) {
               <p className="font-serif text-[17px] text-[#2C1A0E] leading-relaxed italic relative z-10 mb-3">
                 "{article.body.quote.text}"
               </p>
-              <span className="text-[12px] text-[#9a7a6a] font-medium">
+              <span className="text-[13px] text-[#9a7a6a] font-medium">
                 — {article.body.quote.author}
               </span>
             </motion.div>
@@ -108,7 +108,7 @@ export default function ArticleContent({ article }: { article: Article }) {
           className="flex flex-col gap-4 lg:sticky lg:top-20 order-first lg:order-last"
         >
           <div className="bg-[#F5F0E8] rounded-3xl p-6">
-            <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-4">
+            <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-4">
               En bref
             </div>
             <div className="flex flex-col divide-y divide-[#7B1C1C]/8">
@@ -116,8 +116,8 @@ export default function ArticleContent({ article }: { article: Article }) {
                 <div key={i} className="flex items-center gap-4 py-3.5 first:pt-0 last:pb-0">
                   <span className="text-xl shrink-0">{f.icon}</span>
                   <div>
-                    <div className="text-[11px] text-[#9a7a6a] mb-0.5">{f.label}</div>
-                    <div className="text-[14px] font-medium text-[#2C1A0E]">{f.value}</div>
+                    <div className="text-[13px] text-[#9a7a6a] mb-0.5">{f.label}</div>
+                    <div className="text-[15px] font-medium text-[#2C1A0E]">{f.value}</div>
                   </div>
                 </div>
               ))}
@@ -126,18 +126,18 @@ export default function ArticleContent({ article }: { article: Article }) {
 
           <div className="bg-[#F5F0E8] rounded-3xl p-6 flex items-center gap-4">
             <span
-              className="text-[12px] font-medium px-3 py-1.5 rounded-full shrink-0"
+              className="text-[13px] font-medium px-3 py-1.5 rounded-full shrink-0"
               style={{ background: article.tagBg, color: article.tagColor }}
             >
               {article.tag}
             </span>
-            <span className="text-[13px] text-[#7a5a4a] leading-snug">
+            <span className="text-[15px] text-[#7a5a4a] leading-snug">
               {article.date} · {article.readTime} de lecture
             </span>
           </div>
 
           <div className="bg-[#7B1C1C] rounded-3xl p-6">
-            <div className="text-[11px] font-medium text-white/50 tracking-wide uppercase mb-4">
+            <div className="text-[13px] font-medium text-white/50 tracking-wide uppercase mb-4">
               Partager
             </div>
             <div className="flex flex-col gap-2">
@@ -145,7 +145,7 @@ export default function ArticleContent({ article }: { article: Article }) {
                 <button
                   key={s.id}
                   onClick={s.onClick}
-                  className="flex items-center gap-3 text-[13px] text-white/70 hover:text-white transition-colors cursor-pointer py-1"
+                  className="flex items-center gap-3 text-[15px] text-white/70 hover:text-white transition-colors cursor-pointer py-1"
                 >
                   <span>{s.icon}</span>
                   {s.label}

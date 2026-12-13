@@ -20,7 +20,7 @@ export default function ChaineSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
           Comment ça marche
         </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
@@ -46,7 +46,7 @@ export default function ChaineSection() {
                 <div className="font-serif text-[15px] text-[#7B1C1C] font-medium mb-1">
                   {m.label}
                 </div>
-                <div className="text-[11px] text-[#9a7a6a] leading-snug">{m.desc}</div>
+                <div className="text-[13px] text-[#9a7a6a] leading-snug">{m.desc}</div>
               </div>
               {i < maillons.length - 1 && (
                 <div className="hidden md:flex absolute -right-2 top-1/2 -translate-y-1/2 z-10 w-4 h-4 items-center justify-center text-[#7B1C1C]/30 text-lg">
@@ -66,7 +66,7 @@ export default function ChaineSection() {
         className="mt-6 bg-white/60 rounded-2xl px-6 py-4 flex items-center gap-3"
       >
         <span className="text-xl">📱</span>
-        <p className="text-[13px] text-[#5a3a2a] leading-snug">
+        <p className="text-[15px] text-[#5a3a2a] leading-snug">
           Proxilait connecte chaque maillon en temps réel — collectes, paiements, livraisons et traçabilité sur une seule plateforme.{" "}
           <Link href="/proxilait" className="text-[#5A8C1A] font-medium hover:underline">
             En savoir plus →

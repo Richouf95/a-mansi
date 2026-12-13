@@ -37,13 +37,13 @@ export default function NutritionSection({ prod }: { prod: Product }) {
       >
         {/* En-tête */}
         <div className="md:w-96 shrink-0">
-          <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+          <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
             Composition
           </div>
           <h2 className="font-serif text-[24px] text-[#7B1C1C] leading-snug mb-4">
             Valeurs nutritionnelles
           </h2>
-          <p className="text-[12px] text-[#7a5a4a] leading-relaxed">
+          <p className="text-[13px] text-[#7a5a4a] leading-relaxed">
             Pour{" "}
             <span className="font-medium text-[#7B1C1C]">
               {prod.valeurs_nutritionnelles.pour}
@@ -53,18 +53,18 @@ export default function NutritionSection({ prod }: { prod: Product }) {
 
           {/* Ingrédients */}
           <div className="mt-8">
-            <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+            <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
               Ingrédients
             </div>
-            <p className="text-[12px] text-[#5a3a2a] leading-relaxed">{prod.ingredients}</p>
+            <p className="text-[13px] text-[#5a3a2a] leading-relaxed">{prod.ingredients}</p>
           </div>
 
           {/* Emballage */}
           <div className="mt-6">
-            <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
+            <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
               Emballage
             </div>
-            <p className="text-[12px] text-[#5a3a2a]">{prod.forme_emballage}</p>
+            <p className="text-[13px] text-[#5a3a2a]">{prod.forme_emballage}</p>
           </div>
         </div>
 
@@ -85,13 +85,13 @@ export default function NutritionSection({ prod }: { prod: Product }) {
                     }`}
                   >
                     <span
-                      className={`text-[13px] text-[#5a3a2a] ${
-                        row.sub ? "pl-4 text-[12px] text-[#7a5a4a]" : "font-medium"
+                      className={`text-[15px] text-[#5a3a2a] ${
+                        row.sub ? "pl-4 text-[13px] text-[#7a5a4a]" : "font-medium"
                       }`}
                     >
                       {row.label}
                     </span>
-                    <span className="text-[13px] font-semibold text-[#7B1C1C] tabular-nums">
+                    <span className="text-[15px] font-semibold text-[#7B1C1C] tabular-nums">
                       {row.value}
                     </span>
                   </motion.div>
@@ -107,14 +107,14 @@ export default function NutritionSection({ prod }: { prod: Product }) {
                   transition={{ duration: 0.4, delay: 0.2 }}
                   className="mt-5"
                 >
-                  <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-3">
+                  <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-3">
                     Vitamines présentes
                   </div>
                   <div className="flex flex-wrap gap-2">
                     {prod.valeurs_nutritionnelles.vitamines.map((v) => (
                       <span
                         key={v}
-                        className="bg-white border border-[#7B1C1C]/12 text-[#7B1C1C] text-[12px] font-medium px-3 py-1 rounded-full shadow-[0_1px_4px_rgba(123,28,28,0.06)]"
+                        className="bg-white border border-[#7B1C1C]/12 text-[#7B1C1C] text-[13px] font-medium px-3 py-1 rounded-full shadow-[0_1px_4px_rgba(123,28,28,0.06)]"
                       >
                         Vit. {v}
                       </span>
@@ -125,7 +125,7 @@ export default function NutritionSection({ prod }: { prod: Product }) {
             </>
           ) : (
             <div className="bg-white rounded-2xl px-6 py-8 text-center shadow-[0_2px_16px_rgba(123,28,28,0.05)]">
-              <p className="text-[13px] text-[#7a5a4a]">
+              <p className="text-[15px] text-[#7a5a4a]">
                 Valeurs nutritionnelles en cours d'analyse.
               </p>
             </div>

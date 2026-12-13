@@ -13,13 +13,13 @@ export default function HistoireSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
         >
-          <div className="text-[10px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-3">
+          <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-3">
             Nos origines
           </div>
           <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug mb-6">
             D&apos;une frustration naît une entreprise
           </h2>
-          <div className="flex flex-col gap-4 text-[14px] text-[#5a3a2a] leading-[1.85]">
+          <div className="flex flex-col gap-4 text-[15px] text-[#5a3a2a] leading-[1.85]">
             <p>
               A&apos;mansi est née d&apos;un constat : le Niger est un pays d&apos;éleveurs, riche en lait local, mais ses marchés sont inondés de poudre importée. Une aberration économique et culturelle que ses fondateurs ont décidé de corriger.
             </p>
