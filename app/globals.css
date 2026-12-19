@@ -100,3 +100,8 @@
 .marquee-track:hover {
   animation-play-state: paused;
 }
+@keyframes stat-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-stat-in { animation: stat-in 0.4s ease-out; }

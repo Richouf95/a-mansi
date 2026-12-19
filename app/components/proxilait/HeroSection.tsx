@@ -18,10 +18,6 @@ export default function HeroSection() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="order-2 lg:order-1"
         >
-          <span className="inline-flex items-center gap-2 text-[13px] font-medium text-[#A8E060] tracking-[0.15em] uppercase border border-[#5A8C1A]/40 bg-[#5A8C1A]/10 px-3.5 py-1.5 rounded-full mb-6">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#A8E060] animate-pulse" />
-            Application mobile
-          </span>
 
           <h1 className="font-serif text-[44px] md:text-[58px] text-white leading-[1.1] mb-5">
             La filière laitière{" "}

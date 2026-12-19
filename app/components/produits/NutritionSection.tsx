@@ -37,9 +37,6 @@ export default function NutritionSection({ prod }: { prod: Product }) {
       >
         {/* En-tête */}
         <div className="md:w-96 shrink-0">
-          <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
-            Composition
-          </div>
           <h2 className="font-serif text-[24px] text-[#7B1C1C] leading-snug mb-4">
             Valeurs nutritionnelles
           </h2>

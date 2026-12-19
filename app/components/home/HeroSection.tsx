@@ -1,6 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
+import StatsTicker from "./StatsTicker";
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/app/components/ui/AppStoreButtons";
+
+const STATS: { val: string; label: string; note?: string }[] = [
+  { val: "60", label: "producteurs" },
+  { val: "4", label: "collecteurs indépendants" },
+  { val: "25", label: "points de vente" },
+  { val: "12", label: "saveurs 100% locales" },
+  { val: "+200", label: "personnes formées", note: "(dont 95% femmes)" },
+];
 
 export default function HeroSection() {
   return (
@@ -16,11 +25,8 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-black/55" />
 
       <div className="relative z-10 px-5 lg:px-10 pb-12 w-full lg:max-w-200 text-white">
-        <span className="inline-block bg-white/20 rounded-full px-3 py-1 text-[11px] sm:text-xs uppercase mb-4">
-          Laiterie Fromagerie
-        </span>
 
-        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.1] mb-3">
+        <h1 className="text-3xl sm:text-4xl lg:text-6xl font-semibold leading-[1.1] mb-3">
           Le bon goût du lait local
           <br />
           <strong className="text-yellow-300 font-pumpkin">
@@ -28,7 +34,7 @@ export default function HeroSection() {
           </strong>
         </h1>
 
-        <p className="text-sm sm:text-base md:text-lg text-white/80 mb-6 max-w-105">
+        <p className="text-sm sm:text-base md:text-lg text-white/80 mb-6 max-w-160">
           Transformation et commercialisation de produits laitiers nigériens
           100% naturels, directement issus des éleveurs locaux.
         </p>
@@ -85,34 +91,22 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Stats desktop */}
-      <div className="hidden lg:flex absolute right-10 bottom-12 z-10 flex-col gap-3">
-        {[
-          { val: "20+", label: "Fournisseurs", bold: true },
-          { val: "8", label: "Produits dérivés", bold: false },
-          { val: "100%", label: "Lait local", bold: false },
-        ].map((s) => (
-          <div key={s.label} className="bg-white/20 backdrop-blur-md border border-white/30 rounded-xl px-5 py-3 text-center shadow-lg w-52">
-            <div className={`text-yellow-300 leading-none ${s.bold ? "text-2xl font-bold" : "text-xl font-semibold"}`}>
+      {/* Stats tablette + desktop */}
+      <div className="hidden md:flex absolute right-4 lg:right-10 top-24 z-10 flex-col gap-3">
+        {STATS.map((s) => (
+          <div key={s.label} className="bg-white/20 backdrop-blur-md border border-white/30 rounded-xl px-5 py-2.5 text-center shadow-lg w-52">
+            <div className="text-yellow-300 leading-none text-2xl font-bold">
               {s.val}
             </div>
             <div className="text-xs text-white/90 mt-1 font-medium">{s.label}</div>
+            {s.note && <div className="text-[11px] text-white/70">{s.note}</div>}
           </div>
         ))}
       </div>
 
-      {/* Stats mobile */}
-      <div className="lg:hidden absolute top-20 right-4 z-10 flex flex-col gap-2">
-        {[
-          { val: "20+", label: "Fournisseurs" },
-          { val: "8", label: "Produits" },
-          { val: "100%", label: "Local" },
-        ].map((s) => (
-          <div key={s.label} className="bg-white/20 backdrop-blur-md border border-white/30 rounded-full px-3 py-1 text-center">
-            <span className="text-yellow-300 text-sm font-bold">{s.val}</span>
-            <span className="text-[11px] text-white/90 ml-1">{s.label}</span>
-          </div>
-        ))}
+      {/* Stats mobile : un chiffre à la fois */}
+      <div className="md:hidden absolute top-20 left-4 right-4 z-10">
+        <StatsTicker stats={STATS} />
       </div>
     </section>
   );

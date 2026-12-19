@@ -43,11 +43,6 @@ export default function MissionSection() {
           transition={{ duration: 0.6 }}
           className="max-w-xl"
         >
-          <span className="inline-flex items-center gap-2 text-[13px] font-medium text-[#5A8C1A] tracking-[0.18em] uppercase mb-4 border border-[#5A8C1A] px-3 py-1 rounded-lg">
-            <span className="w-2 h-2 rounded-full bg-[#5A8C1A]" />
-            Notre vision
-          </span>
-
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-[#7B1C1C] leading-tight mb-6">
             Redonner sa juste valeur
             <br />

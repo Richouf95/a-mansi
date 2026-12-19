@@ -39,15 +39,10 @@ export default function ProductsSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <div className="text-[11px] text-center font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
-            Nos produits
-          </div>
           <h2 className="font-serif text-[28px] text-[#7B1C1C] leading-tight text-center mb-4">
-            Une gamme issue du
-            <br />
-            meilleur lait nigérien
+            Une gamme issue du meilleur lait nigérien
           </h2>
-          <p className="text-[#7B1C1C]/50 max-w-sm text-center">
+          <p className="text-[#7B1C1C]/50 max-w-xl text-center text-balance">
             Chaque produit est soigneusement sélectionné pour vous offrir une
             expérience authentique et raffinée.
           </p>

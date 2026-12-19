@@ -79,9 +79,6 @@ export default function AxesSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
-          Notre action
-        </div>
         <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug">
           Quatre axes d'impact
         </h2>

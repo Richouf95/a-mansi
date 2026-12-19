@@ -19,9 +19,6 @@ export default function PointsDeVenteSection() {
         transition={{ duration: 0.6 }}
         className="text-center mb-10"
       >
-        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
-          Points de vente
-        </div>
         <h2 className="font-serif text-[28px] text-[#7B1C1C] mb-4">
           Où trouver nos produits
         </h2>

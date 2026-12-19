@@ -18,9 +18,6 @@ export default function RelatedArticles({ articles }: { articles: Article[] }) {
         transition={{ duration: 0.6 }}
         className="mb-8"
       >
-        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
-          Continuer à lire
-        </div>
         <h2 className="font-serif text-[26px] text-[#7B1C1C]">Autres actualités</h2>
       </motion.div>
 

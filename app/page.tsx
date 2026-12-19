@@ -21,7 +21,7 @@ export default function Home() {
       <PartnersSection />
       <CTABanner
         title="Prêt à rejoindre la filière ?"
-        subtitle="Éleveur, distributeur ou consommateur — il y a une place pour vous dans l'écosystème A'mansi."
+        subtitle="Que vous soyez éleveur, distributeur ou consommateur, rejoignez A'mansi."
         buttons={[
           { label: "Commander nos produits", href: "/produits", variant: "primary" },
           { label: "Rejoindre Proxilait", href: "/proxilait", variant: "outline" },
