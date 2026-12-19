@@ -29,7 +29,7 @@ export default function HeroSection() {
           Laiterie Fromagerie
         </span>
 
-        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.1] mb-3">
+        <h1 className="text-3xl sm:text-4xl lg:text-6xl font-semibold leading-[1.1] mb-3">
           Le bon goût du lait local
           <br />
           <strong className="text-yellow-300 font-pumpkin">
@@ -37,7 +37,7 @@ export default function HeroSection() {
           </strong>
         </h1>
 
-        <p className="text-sm sm:text-base md:text-lg text-white/80 mb-6 max-w-105">
+        <p className="text-sm sm:text-base md:text-lg text-white/80 mb-6 max-w-160">
           Transformation et commercialisation de produits laitiers nigériens
           100% naturels, directement issus des éleveurs locaux.
         </p>
