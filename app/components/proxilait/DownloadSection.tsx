@@ -18,9 +18,6 @@ export default function DownloadSection() {
           transition={{ duration: 0.6 }}
           className="lg:col-span-2"
         >
-          <div className="text-[11px] font-medium text-[#A8E060] tracking-[0.15em] uppercase mb-3">
-            Disponible maintenant
-          </div>
           <h2 className="font-serif text-[32px] md:text-[42px] text-white leading-[1.15] mb-4">
             Rejoignez la filière <br />
             <em className="text-[#FAD060] not-italic">intelligente</em>

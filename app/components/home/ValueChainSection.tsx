@@ -12,7 +12,7 @@ const chainSteps = [
     badge: "Origine",
     badgeBg: "rgba(90,140,26,0.35)",
     badgeColor: "#A8E060",
-    detail: "20+ éleveurs partenaires dans les régions de Tillabéri et Dosso. Collecte quotidienne avec suivi qualité sur Proxilait.",
+    detail: "60 éleveurs partenaires dans les régions de Tillabéri et Dosso. Collecte quotidienne avec suivi qualité sur Proxilait.",
   },
   {
     emoji: FlaskConical,
@@ -76,9 +76,6 @@ export default function ValueChainSection() {
         transition={{ duration: 0.6 }}
         className="mb-9 text-center max-w-2xl mx-auto"
       >
-        <div className="text-[11px] font-medium text-white/50 tracking-[0.12em] uppercase mb-2">
-          De la source à la table
-        </div>
         <h2 className="font-serif text-[28px] text-white mb-1.5">
           Une chaîne de valeur intégrée
         </h2>

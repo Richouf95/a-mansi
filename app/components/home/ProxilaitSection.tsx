@@ -29,14 +29,14 @@ export default function ProxilaitSection() {
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-3 items-center gap-10 px-8 md:px-12 md:py-16">
             <div className="drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]">
               <h3 className="text-2xl md:text-3xl font-bold uppercase leading-tight mb-6 text-[#5A3A2A] lg:text-white">
-                Votre laiterie préférée,
+                Commandez vos produits A&apos;mansi
                 <br />
-                partout avec vous.
+                depuis votre téléphone.
               </h3>
               <ul className="space-y-3 text-sm md:text-base text-[#5A3A2A] lg:text-white">
-                <li>- Commandes instantanées</li>
-                <li>- Suivi de livraison en temps réel</li>
-                <li>- Offres exclusives et fidélité</li>
+                <li>- Commandez en quelques clics</li>
+                <li>- Suivez votre livraison</li>
+                <li>- Retrouvez les points de vente près de vous</li>
               </ul>
             </div>
 

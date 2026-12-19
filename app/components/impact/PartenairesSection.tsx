@@ -20,9 +20,6 @@ export default function PartenairesSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <div className="text-[11px] font-medium text-white/50 tracking-[0.12em] uppercase mb-3">
-            Transparence & redevabilité
-          </div>
           <h2 className="font-serif text-[28px] md:text-[34px] text-white leading-snug mb-4">
             Nous rendons compte à nos partenaires
           </h2>

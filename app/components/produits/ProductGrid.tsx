@@ -73,7 +73,7 @@ function ProductCard({ prod, i }: { prod: Product; i: number }) {
   );
 }
 
-function SectionHeader({ tag, title, desc }: { tag: string; title: string; desc: string }) {
+function SectionHeader({ title, desc }: { title: string; desc: string }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -82,7 +82,6 @@ function SectionHeader({ tag, title, desc }: { tag: string; title: string; desc:
       transition={{ duration: 0.6 }}
       className="mb-8"
     >
-      <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">{tag}</div>
       <h2 className="font-serif text-[28px] text-[#7B1C1C] leading-tight">{title}</h2>
       <p className="text-[15px] text-[#5a3a2a] mt-3 max-w-2xl">{desc}</p>
     </motion.div>
@@ -101,7 +100,6 @@ export default function ProductGrid({ yaourts, fromagesSecs, fromagesFrais, beur
     <>
       <section id="yaourts" className="bg-white py-12 px-8 md:px-10">
         <SectionHeader
-          tag="Yaourts"
           title="Yaourts et produits fermentés"
           desc="Nos yaourts et laits fermentés sont fabriqués avec du lait local et des ferments naturels. Disponibles en différents formats, ils allient tradition et bienfaits nutritionnels."
         />
@@ -112,7 +110,6 @@ export default function ProductGrid({ yaourts, fromagesSecs, fromagesFrais, beur
 
       <section id="fromages-secs" className="bg-[#F5F0E8] py-12 px-8 md:px-10">
         <SectionHeader
-          tag="Fromages secs"
           title="Tchoukou — fromage sec traditionnel"
           desc="Le Tchoukou est le fromage sec emblématique du Niger, fabriqué selon des recettes ancestrales. Riche en protéines et calcium, il se déguste en grignotage ou en apéro."
         />
@@ -123,7 +120,6 @@ export default function ProductGrid({ yaourts, fromagesSecs, fromagesFrais, beur
 
       <section id="fromages-frais" className="bg-white py-12 px-8 md:px-10">
         <SectionHeader
-          tag="Fromages frais"
           title="Fromages frais au lait local"
           desc="Nos fromages frais sont élaborés quotidiennement avec du lait entier de vache. Disponibles en versions nature, sucrée, salée ou aux herbes, ils s'adaptent à toutes vos envies."
         />
@@ -134,7 +130,6 @@ export default function ProductGrid({ yaourts, fromagesSecs, fromagesFrais, beur
 
       <section id="beurres" className="bg-[#F5F0E8] py-12 px-8 md:px-10">
         <SectionHeader
-          tag="Beurres"
           title="Beurres traditionnels"
           desc="Nos beurres sont extraits du lait de vache selon des méthodes traditionnelles nigériennes. Du Doungoulé brut au Manshanou (Ghee) épicé, ils subliment vos plats et vos recettes."
         />

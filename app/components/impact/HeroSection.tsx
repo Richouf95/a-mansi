@@ -26,10 +26,6 @@ export default function HeroSection() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl"
         >
-          <span className="inline-flex items-center gap-2 text-[13px] font-medium text-white/70 tracking-[0.15em] uppercase border border-white/20 bg-white/8 px-3.5 py-1.5 rounded-full mb-6">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#A8E060]" />
-            Réalisations & objectifs
-          </span>
 
           <h1 className="font-serif text-[46px] md:text-[62px] text-white leading-[1.08] mb-5">
             Un impact réel,{" "}

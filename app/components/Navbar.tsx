@@ -33,7 +33,7 @@ export default function Navbar() {
       {/* Desktop CTA */}
       <Link
         href="/contact"
-        className="hidden lg:flex bg-[#90C528] text-white rounded-md px-5 py-2 text-[15px] font-medium hover:bg-[#3B6D11] transition-colors"
+        className="hidden lg:flex bg-white text-[#7B1C1C] rounded-md px-5 py-2 text-[15px] font-medium hover:bg-white/85 transition-colors"
       >
         Nous contacter
       </Link>

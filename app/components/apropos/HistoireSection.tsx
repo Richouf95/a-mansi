@@ -13,9 +13,6 @@ export default function HistoireSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
         >
-          <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-3">
-            Nos origines
-          </div>
           <h2 className="font-serif text-[30px] md:text-[36px] text-[#7B1C1C] leading-snug mb-6">
             D&apos;une frustration naît une entreprise
           </h2>

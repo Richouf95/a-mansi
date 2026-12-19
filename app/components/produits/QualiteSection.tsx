@@ -20,9 +20,6 @@ export default function QualiteSection() {
         transition={{ duration: 0.6 }}
         className="mb-10"
       >
-        <div className="text-[11px] font-medium text-white/50 tracking-[0.12em] uppercase mb-2">
-          Notre engagement qualité
-        </div>
         <h2 className="font-serif text-[28px] md:text-[32px] text-white">
           Du lait à votre table : un processus maîtrisé
         </h2>

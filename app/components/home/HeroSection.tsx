@@ -25,9 +25,6 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-black/55" />
 
       <div className="relative z-10 px-5 lg:px-10 pb-12 w-full lg:max-w-200 text-white">
-        <span className="inline-block bg-white/20 rounded-full px-3 py-1 text-[11px] sm:text-xs uppercase mb-4">
-          Laiterie Fromagerie
-        </span>
 
         <h1 className="text-3xl sm:text-4xl lg:text-6xl font-semibold leading-[1.1] mb-3">
           Le bon goût du lait local

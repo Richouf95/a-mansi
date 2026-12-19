@@ -25,7 +25,7 @@ export default function CTABanner({
 }: CTABannerProps) {
   return (
     <section
-      className="py-12 px-8 md:px-12 flex items-center justify-between gap-8 flex-col md:flex-row"
+      className="py-12 px-8 md:px-12 flex lg:items-center justify-between gap-8 flex-col lg:flex-row"
       style={{ background: bg }}
     >
       <motion.div
@@ -50,7 +50,7 @@ export default function CTABanner({
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className={`w-full sm:w-52 rounded-lg px-6 py-3 text-[15px] font-medium cursor-pointer transition-colors ${
+              className={`w-full sm:w-64 rounded-lg px-6 py-3 text-[15px] font-medium cursor-pointer transition-colors ${
                 btn.variant === "primary"
                   ? "bg-white text-[#E87020]"
                   : "bg-transparent border border-white/30 text-white hover:bg-white/10"

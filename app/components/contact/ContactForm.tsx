@@ -121,9 +121,6 @@ export default function ContactForm() {
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-6">
               <div>
-                <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
-                  Formulaire de contact
-                </div>
                 <h2 className="font-serif text-[28px] text-[#7B1C1C]">Envoyez-nous un message</h2>
               </div>
 

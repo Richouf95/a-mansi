@@ -22,9 +22,6 @@ export default function HeroSection() {
         className="relative z-2 px-8 md:px-10 pb-12 max-w-7xl mx-auto w-full"
       >
         <div className="backdrop-blur-md bg-black/25 border border-white/10 rounded-2xl p-6 max-w-lg">
-          <span className="inline-block bg-white/15 border border-white/30 text-white/90 text-[11px] font-medium tracking-[0.12em] uppercase rounded-full px-3.5 py-1 mb-4">
-            Catalogue complet
-          </span>
           <h1 className="font-serif text-[38px] md:text-[48px] font-semibold text-white leading-[1.15] mb-3">
             Nos <em className="text-[#FAD060] not-italic">produits</em> laitiers
           </h1>

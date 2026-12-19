@@ -15,9 +15,6 @@ export default function MapSection() {
         transition={{ duration: 0.6 }}
         className="mb-8"
       >
-        <div className="text-[11px] font-medium text-[#5A8C1A] tracking-[0.12em] uppercase mb-2">
-          Où nous trouver
-        </div>
         <h2 className="font-serif text-[28px] text-[#7B1C1C] mb-4">
           Nos points de vente à Niamey
         </h2>

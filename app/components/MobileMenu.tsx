@@ -63,7 +63,7 @@ export default function MobileMenu() {
               <Link
                 href="/contact"
                 onClick={() => setOpen(false)}
-                className="mt-auto bg-[#5A8C1A] text-white rounded-md py-2 text-center text-[15px] font-medium"
+                className="mt-auto bg-white text-[#7B1C1C] rounded-md py-2 text-center text-[15px] font-medium"
               >
                 Nous contacter
               </Link>
