@@ -18,7 +18,7 @@ export default function MobileMenu() {
     <>
       <button
         onClick={() => setOpen(true)}
-        className="md:hidden text-white"
+        className="lg:hidden text-white"
         aria-label="Ouvrir le menu"
       >
         <Menu size={24} />
